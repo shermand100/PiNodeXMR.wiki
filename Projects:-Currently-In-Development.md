@@ -19,7 +19,7 @@ Once your hidden service and tunnel is set up, you can take these settings to th
 
 PiNode-XMR Node status will read as normal, as will it's systemd status.
 
-I'm currently needing some help and at work stop with I2P. I just cannot get the node to "Handshake" with another I2P node. The handshake fails, and so i assume it findsthe I2P node but encounters an auth problem. Without this first connection my node cannot be "seeded" with more peers. So I'm left with a stable IPv4 node until resolved.
+I'm currently needing some help and at work stop with I2P. I just cannot get the node to "Handshake" with another I2P node. The handshake fails, and so I assume it finds the I2P node but encounters an auth problem. It's kind of promising it got to the handshake stage (it found the node) but without this first connection my node cannot be "seeded" with more peers. So I'm left with a stable IPv4 node until resolved. More testing and research needed.
 
 # IP2GEO Tools
 
