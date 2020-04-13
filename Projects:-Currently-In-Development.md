@@ -29,15 +29,20 @@ So for a while now you've had a few text format status boxes that show recently 
 
 The Monerod command --print-pl outputs up to 1000 Nodes in a format like this:
 
+
+***
+
 white      0000000036fb6b51          116.203.42.1:18080        18089 -     181  d0.h10.m13.s22
+
+***
+
 white      00000000a3172789          24.15.134.1:18080         -     -     0    d0.h7.m43.s54
+
+***
+
 white      00000000c6ea5a0b          192.99.232.2:18080        -     -     0    d0.h13.m39.s36
-white      000000003d0cd31c          73.234.126.3:18080        -     -     0    d1.h20.m12.s37
-white      00000000985823e4          69.167.12.4:18080         -     -     0    d2.h2.m26.s0
-white      00000000029a4470          198.84.175.4:18080        -     -     0    d1.h22.m14.s49
-white      000000000273d141          204.8.15.5:18080          -     -     0    d0.h15.m18.s49
-white      000000006a458090          73.205.45.5:18080         -     -     0    d0.h2.m10.s28
-white      00000000304bea5d          212.51.159.5:18080        -     -     0    d1.h14.m11.s27
+
+***
 
 From this you can extract the IP, and run it through a database to extract info of what is likely* to be a nodes Country, Region, City, ISP, Lat&Long.
 On a free database (such as what MaxMind.com offer) it's reported that it gives accurate results to a country level at 90% or more for developed countries, with city level accuracy at 75%. I2P, tor, or nodes run on a virtual service (rented data centre) would not disclose the location of their true owner.
@@ -50,7 +55,7 @@ Anyway a sample of the results:
 
 As you can see the quality reduces as the map is brought in tighter on a location, and resolution cannot be increased any higher on a Raspi3 due to RAM limits.
 
-At the bottom of the page is the result of another script that produces the data that was used for the map into a CSV database with <TAB> separated values. This is a format that is very well suited for importing into spreadsheets where you can manipulate as you wish, (Pie charts of country distribution for example).
+At the bottom of the page is the result of another script that produces the data that was used for the map into a CSV database with TAB separated values. This is a format that is very well suited for importing into spreadsheets where you can manipulate as you wish, (Pie charts of country distribution for example).
 
 To create this page:
 * IP location database (updated weekly - free with signup) https://dev.maxmind.com/geoip/geoip2/geolite2/
