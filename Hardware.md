@@ -26,7 +26,7 @@ The following list of devices will require members of the community to participa
 | Device          | Base disk Image | Tested?|   Status  | Build time        | Notes |
 | :--------------:| :-------------: |:------:| :------:  |:-----------------:|:-----:|
 | Pine A64-LTS    | [buster_current](https://dl.armbian.com/pine64/)  | PENDING| ❓        |❓                 |     |
-| Rock 64 | [buster_current](https://dl.armbian.com/rock64/)  | PENDING| ❓        |❓                 |     |
+| Rock 64 | [buster_current](https://dl.armbian.com/rock64/)  | In Progress| Unstable|4 hrs | Monerod crashes with segmentation fault |
 | Le Potato| [buster_current_minimal](https://dl.armbian.com/lepotato/)  | PENDING| ❓        |❓                 |     |
 | Banana Pi M64| [buster_current_minimal](https://dl.armbian.com/bananapim64/)  | PENDING| ❓        |❓                 |     |
 | Odroid C2 | [buster_current_minimal](https://dl.armbian.com/odroidc2/)  | PENDING| ❓        |❓                 |     |
