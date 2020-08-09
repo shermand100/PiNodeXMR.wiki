@@ -62,6 +62,18 @@ _Note: This also allows you to mine for RPC credits with a powerful device, then
 ![returning client](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/rpc_pay_wallet2.png)
 
 
+***
+
+
+## Security
+
+A final important note:
+
+The default Monero RPC node port is 18081 (changeable in the global settings section of node control) This would be normally be forwarded/opened by yourself via your router firewall settings to allow wallet connections for every node run type on PiNode-XMR **except RPC Pay** This is usually fine as it is protected by the RPC username:password combo.
+
+However when running the node in the RPC Pay mode, the **default RPC port becomes un-restricted**, and the port specified as the **RPC pay port becomes the restricted port** so please ensure your firewall rules reflect this so as not to allow accidental external access to the unrestricted port.
+
+In a later version I will change the way this works to avoid this type of accidental exposure.
 
 
 
