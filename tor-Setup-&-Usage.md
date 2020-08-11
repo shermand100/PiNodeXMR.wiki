@@ -1,8 +1,9 @@
-# Experimental feature, pre-PiNode-XMR v4. Feature stable, undergoing testing and optimisation.
+# How PiNode-XMR implements tor usage.
 
 This Wiki will show PiNode-XMR's (Debian based system) configuration and implementation of
 * tor installation
 * tor hidden service & SOCKS tunnel setup
+* tor service start/stop
 * Monerod commands
 * Systemd config
 
@@ -15,7 +16,7 @@ Your address is held at, and can be viewed with `sudo cat /var/lib/tor/hidden_se
 
 ## tor hidden service & SOCKS setup
 
-During install from the PiNode-XMR menu the hidden service config `/etc/tor/torrc` file is downloaded from this repository [https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/Raspbian-install/etc/tor/torrc](https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/Raspbian-install/etc/tor/torrc) and moved into location for you.
+During install from the PiNode-XMR menu the hidden service config `/etc/tor/torrc` file is downloaded from the appropriate repository (Devolopent,Raspbian or Armbian - user selected) and moved into location for you.
 
 The key elements of this config file are:
 ***
@@ -27,15 +28,17 @@ The key elements of this config file are:
 
  HiddenServiceDir /var/lib/tor/hidden_service/
 
- HiddenServicePort 18081 127.0.0.1:18081
+ HiddenServicePort 18080 127.0.0.1:18081
 ***
 The SOCKSPort will be used for our outgoing transactions
 
-ControlPort is for the NYX (previously known as ARM) tor monitoring service. This can be used to view errors, logs and badwidth usage among other tools. The HashedControlPassword is the hash of `PiNodeXMR` used to access NYX.
+ControlPort is for the NYX (previously known as ARM) tor monitoring service. This can be used to view errors, logs and bandwidth usage among other tools. The HashedControlPassword is the hash of `PiNodeXMR` used to access NYX.
 
 HiddenServiceDir is where keys and hostname/addresses are kept
 
-HiddenServicePort is telling the hidden service that conections to your <addr>.onion at port 18081 should be re-directed to 127.0.0.1:18081. This will later be configured as our RPC addr:port.
+HiddenServicePort is telling the hidden service that conections to your <addr>.onion at port 18080 should be re-directed to 127.0.0.1:18081. This will later be configured as our RPC addr:port allowing external RPC connections via our .onion hostname.
+
+_You may notice that monero documentation specifies using 18081 127.0.0.1:18081 for normal p2p use but does not give much info on RPC connections. I have found my configuration shown on this page to work, allowing extrenal .onion rpc connections via the torrified monerujo app. Wallet sync and transaction broadcast worked as expected (once suitable seed peers were established)._
 
 ## Monerod
 
@@ -43,7 +46,7 @@ That first bit is simple with very few deviations from what tor ships as default
 
 Monerod is a little more complex, I will share below a simplified (all non-tor flags removed, --in-peers, --max-log-files etc) command used to start the 'tor-ified' node, then I'll simplify and explain each component:
 
-`DNS_PUBLIC=tcp TORSOCKS_ALLOW_INBOUND=1 ./monero/build/release/bin/monerod --p2p-bind-ip 127.0.0.1 --no-igd --rpc-bind-ip=127.0.0.1 --rpc-bind-port=18081 --tx-proxy tor,127.0.0.1:9050 --anonymous-inbound <my-hidden-service>.onion:18081,<device-ip>:18080 --confirm-external-bind --rpc-login=<username>:<password> --rpc-ssl disabled --non-interactive --add-peer <addr>.onion:<port> --add-peer <addr>.onion:<port> --add-peer <addr>.onion:<port>...`
+`DNS_PUBLIC=tcp TORSOCKS_ALLOW_INBOUND=1 ./monero/build/release/bin/monerod --p2p-bind-ip 127.0.0.1 --no-igd --rpc-bind-ip=127.0.0.1 --rpc-bind-port=18081 --tx-proxy tor,127.0.0.1:9050 --anonymous-inbound <my-hidden-service.onion>,<device-ip>:18080 --confirm-external-bind --rpc-login=<username>:<password> --rpc-ssl disabled --non-interactive --add-peer <addr>.onion:<port>`
 
 With reference to [monerodocs.org/interacting/monerod-reference](https://monerodocs.org/interacting/monerod-reference/#p2p-network) and [github.com/monero-project/.../ANONYMITY_NETWORKS.md](github.com/monero-project/monero/blob/master/ANONYMITY_NETWORKS.md)
 
@@ -63,8 +66,8 @@ With reference to [monerodocs.org/interacting/monerod-reference](https://monerod
 
 * `--tx-proxy tor,127.0.0.1:9050` - Outgoing transactions are sent through tor via SOCKS at this address:port. You may specify a maximum number of outgoing connections (for example 10) with `--tx-proxy tor,127.0.0.1:9050,10`
 
-* `--anonymous-inbound` - my-hostname.onion:18081,192.168.1.116:18080 - Inbound Monerod settings for p2p network synchronisation (not RPC)
-  * my-hostname.onion:18081 - Allow inbound monerod connections to your hidden service via hostname (as produced by `sudo cat /var/lib/tor/hidden_service/hostname`) and the hidden service port specified in `/etc/tor/torrc`
+* `--anonymous-inbound` - my-hostname.onion,192.168.1.116:18080 - Inbound Monerod settings for p2p network synchronisation (not RPC)
+  * my-hostname.onion - Allow inbound monerod connections to your hidden service via hostname (as produced by `sudo cat /var/lib/tor/hidden_service/hostname`) and the hidden service port specified in `/etc/tor/torrc`
   * `,` - Then send connections to local monero-daemon found at...
   * `device-ip:18080` - The local IP of the running monerod is produced by `hostname -I` eg 192.168.1.100 and default p2p monerod port 18080. _Note - I found that 127.0.0.1 could not be used here, fails to bind as already in use_
 
@@ -72,11 +75,11 @@ With reference to [monerodocs.org/interacting/monerod-reference](https://monerod
 
 * `--rpc-login=<username>:<password>` - Restricts access to RPC port by username:password authentication.
 
-* `--rpc-ssl disabled` - ssl certificates aren't used for node - wallet authentication yet.
+* `--rpc-ssl disabled` - ssl certificates aren't used for node -> wallet authentication yet.
 
 * `--non-interactive` - Do not require tty in a foreground mode. Helpful when running in a container. By default monerod runs in a foreground and opens stdin for reading. This breaks containerization because no tty gets assigned and monerod process crashes. PiNode-XMR runs monerod in a container to use tor via a systemd service in the background. Systemd config mentioned later.
 
-* `--add-peer` Monerod doesn't by default come with knowledge of any other tor nodes in the network and cannot find them itself. `--add-peer` informs monerod that another tor node exists and that it should contact it on it's addr.onion:port. If connection is successful the added peer will share it's list of tor nodes it is aware of with your node, building an ever growing list of peers. In theory. Peers are stored in /.bitmonero/p2pstate.bin. You can specify many peers to add by repeating usage.
+* `--add-peer` Monerod doesn't by default come with knowledge of any other tor nodes in the network and cannot find them itself. `--add-peer` informs monerod that another tor node exists and that it should contact it on it's addr.onion:port. If connection is successful the added peer will share it's list of tor nodes it is aware of with your node, building an ever growing list of peers. In theory. Peers are stored in /.bitmonero/p2pstate.bin. You can specify many peers as once your specified "app seed peer" has been loaded into p2pstate.bin you may change it to another, on next node start this new seed peer will be added to p2psate.bin.
 
 ## Systemd
 
@@ -116,5 +119,5 @@ I have simply removed the enviroment variables from the systemd.service file and
 
 `Restart=always` changed to `Restart=on-failure`
 
-I hope that adds some context to how tor and monerod can be used together. 
+I hope that adds some context to how tor and monerod can be used together. However as always examination, testing and feedback on these settings is greatly appreciated.
 
