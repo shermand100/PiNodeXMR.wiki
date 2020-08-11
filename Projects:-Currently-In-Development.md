@@ -20,7 +20,7 @@ I expect a 1 week testing phase before release (proposed Sunday 16th August) sho
 ### To try the new version:
 From the web terminal/command line on a PiNode-XMR device
 
-`wget -O - https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/Development-Raspbian/raspbian.sh | bash`
+`wget -O - https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/Development-Raspbian/update-pinodexmr.sh | bash`
 
 Note: To revert back to PiNode-XMR v3.xx.xx from this development branch simply select "Update PiNode-XMR" from the terminal menu. It still links back to the previous version. All variables you've set will be saved.
 
