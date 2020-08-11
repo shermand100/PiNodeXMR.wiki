@@ -121,3 +121,12 @@ I have simply removed the enviroment variables from the systemd.service file and
 
 I hope that adds some context to how tor and monerod can be used together. However as always examination, testing and feedback on these settings is greatly appreciated.
 
+### Wallet connection
+
+You can connect to your PiNode-XMR via it's unique .onion service address using a torrified wallet ( an example on Android would be using "Orbot" to wrap "Monerujo" wallet traffic ).
+
+Connection can be made on port .onion:18080 using RPCusername and RPCpassword as normal.
+
+This connection is very simple and didn't cause much issue on testing. However once the tx sits in PiNode-XMR mempool it requires good tor peer connections in order to broadcast. I took me a while to get a good seed peer for the tx to be broadcast and get included in a block. If this happens to you, stop the node, add a new seed peer and restart the node. Leave for 20 minutes, if it still fails to get included repeat this process.
+
+Seed peers you specify that fail connections are still held in p2pstate.bin and will be periodically checked by the node for connectivity. The key to success may be to get several seed nodes into this list by the method specified above.
