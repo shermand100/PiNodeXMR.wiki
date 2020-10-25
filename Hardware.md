@@ -13,6 +13,8 @@ As of April 2020 PiNode-XMR can be built on top of any ARM based single board co
 | Raspberry Pi 3b+| [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 8hrs|        |
 | Raspberry Pi 4  | [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 4hrs|         |
 | Odroid XU4      | [Buster_current_5.4.28_minimal](https://dl.armbian.com/odroidxu4/) | ✅ | ✅ |Approx 4hrs|    |
+| Odroid HC1      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
+| Odroid HC2      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
 | Orange Pi Plus 2E| [buster_current](https://dl.armbian.com/orangepiplus2e/)  | ✅  | ✅ | Approx 4-6 hours  | Community tested by @dalecooper  |
 
 
