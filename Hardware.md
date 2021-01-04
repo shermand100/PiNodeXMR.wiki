@@ -12,6 +12,7 @@ As of April 2020 PiNode-XMR can be built on top of any ARM based single board co
 | :--------------:| :-------------: |:------:| :------:  |:-----------------:|:-----:|
 | Raspberry Pi 3b+| [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 8hrs|        |
 | Raspberry Pi 4  | [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 4hrs|         |
+| Rock 64 | [buster_current](https://dl.armbian.com/rock64/)  | ✅| ✅|Approx 4 hrs | Requires 4GB RAM (can be supplemented by swap-file)|
 | Odroid XU4      | [Buster_current_5.4.28_minimal](https://dl.armbian.com/odroidxu4/) | ✅ | ✅ |Approx 4hrs|    |
 | Odroid HC1      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
 | Odroid HC2      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
@@ -28,7 +29,6 @@ The following list of devices will require members of the community to participa
 | Device          | Base disk Image | Tested?|   Status  | Build time        | Notes |
 | :--------------:| :-------------: |:------:| :------:  |:-----------------:|:-----:|
 | Pine A64-LTS    | [buster_current](https://dl.armbian.com/pine64/)  | PENDING| ❓        |❓                 |     |
-| Rock 64 | [buster_current](https://dl.armbian.com/rock64/)  | In Progress| Unstable|4 hrs | Monerod crashes with segmentation fault |
 | Le Potato| [buster_current_minimal](https://dl.armbian.com/lepotato/)  | PENDING| ❓        |❓                 |     |
 | Banana Pi M64| [buster_current_minimal](https://dl.armbian.com/bananapim64/)  | PENDING| ❓        |❓                 |     |
 | Odroid C2 | [buster_current_minimal](https://dl.armbian.com/odroidc2/)  | PENDING| ❓        |❓                 |     |
