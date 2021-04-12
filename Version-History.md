@@ -5,6 +5,16 @@ Examples:
 * Version 2 and before - 2.12.19 - Major-Version.Month.Year
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
+## 4.21.04
+* Monero 0.17.2.0
+* Tor hidden service config improved to allow RPC on 18081, and P2P on 18080. Allows for using PiNodeXMR as a seed peer.
+* Tor start script edited to allow RPC connection on LAN over local IPv4 (ie 192.168.x.xxx)
+* Build and update scripts now output errors to ~/debug.log allowing for post event diagnosis of errors.
+* Monero log rotation improved. 1 max log file of 10mb. Apache access granted to ~/.bitmonero/bitmonero.log via Alias.
+* Node Control "Global Settings" upload/download limits format changed to better human readable Mbps (previously was Kbps)
+* 'sudo apt update' added on "extra network tools" options to prevent failed installs due to outdated sources lists when selected.
+* Swap file setting of enabled/disabled persistent between power cycles
+* Completion of USB setup now has 2 options reboot or shutdown. (previously forced reboot but user may want shutdown to remove the USB device)
 
 ## 3.20.04
 * Monero 0.15.0.5
