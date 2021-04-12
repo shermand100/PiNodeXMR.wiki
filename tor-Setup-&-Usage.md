@@ -27,7 +27,9 @@ The key elements of this config file are:
  HashedControlPassword 16:AC98E29BEB12067860AB94CC2C5262F6AA3153863BCB03B8B6FE8A82B4
 
  HiddenServiceDir /var/lib/tor/hidden_service/
+
  HiddenServicePort 18080 127.0.0.1:18080
+
  HiddenServicePort 18081 127.0.0.1:18081
 ***
 The SOCKSPort will be used for our outgoing transactions
