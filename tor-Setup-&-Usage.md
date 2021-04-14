@@ -30,7 +30,7 @@ The key elements of this config file are:
 
  HiddenServicePort 18080 127.0.0.1:18080
 
- HiddenServicePort 18081 127.0.0.1:18081
+ HiddenServicePort 18081 <DEVICE_IP>:18081
 ***
 The SOCKSPort will be used for our outgoing transactions
 
@@ -38,7 +38,10 @@ ControlPort is for the NYX (previously known as ARM) tor monitoring service. Thi
 
 HiddenServiceDir is where keys and hostname/addresses are kept
 
-HiddenServicePort is telling the hidden service that connections to your <addr>.onion at port 18080 should be re-directed to 127.0.0.1:18080 (and respectively 18081 to 18081). This will later be configured as our RPC addr:port allowing external RPC connections via our .onion hostname.
+HiddenServicePort is telling the hidden service that connections to your <addr>.onion at port 18080 should be re-directed to 127.0.0.1:18080 (and respectively 18081 to you local RPC bound port of 18081). This will later be configured as our RPC addr:port allowing external RPC connections via our .onion hostname.
+During the tor install script and the PiNodeXMR update script the command `sudo sed -i "73s/.*/HiddenServicePort 18081 $(hostname -I | awk '{print }'):18081/" /etc/tor/torrc` is run to insert your local device IP into the /etc/tor/torrc file. Each time it is run it replaces line 73 to overwrite with a the latest IP if required.
+
+*Note: Ideally your PiNodeXMR should be set a static local IP from your router, (not subject to DHCP lease times). This will prevent your PiNodeXMR from changing IPs and inadvertently preventing hidden service routing.
 
 
 ## Monerod
