@@ -39,3 +39,29 @@ The following list of devices will require members of the community to participa
 
 #### I'd love to hear from other users of their installation experience. Including devices not listed above or variants of. If you would like to contribute by being a tester please see [https://github.com/monero-ecosystem/PiNode-XMR/issues/3](https://github.com/monero-ecosystem/PiNode-XMR/issues/3) and leave your results there as a comment or the usual means via the PiNode-XMR [Reddit](https://www.reddit.com/r/pinode/) or [telegram](t.me/PiNodeXMR)
 
+***
+
+# Considerations:
+
+### Compatible USB Adapters when attaching HDD/SSD/NVMe
+
+[It's been highlighted](https://www.reddit.com/r/pinode/comments/m1s3dw/xmr_node_freezing_after_an_hour/) by a user that USB mounting and system freezing issues can be caused when a device such as a Raspberry Pi tries to use a data protocol for increased speeds on USB3 that some USB adapters can't support.
+
+This is reported on Raspberry Pi forums but could affect other Linux variations too.
+
+A substantial list of good and bad adapters [can be found externally here](https://jamesachambers.com/raspberry-pi-4-usb-boot-config-guide-for-ssd-flash-drives/)
+
+If you already own a USB adapter you intend to use and either experience data error symptoms or wish to pre-empt against them there is a [simple step to force an older protocol](https://www.raspberrypi.org/forums/viewtopic.php?f=28&t=245931&sid=cccb62295e4e3070f44ec3e8eb634e7d).
+
+***
+
+## Whilst I've got your attention: (Hardware related)
+
+Take a bit of time to plan your build.
+
+You'll see some fairly serious builds out there made by committed tinkerers. These look great and run great but the price tag of the build can put a lot of people off. This in most cases isn't necessary...
+
+In it's simplest and cheapest form this will run on a Raspberry Pi with a 256GB MicroSD card (or 64GB card if running a pruned node), but I should re-iterate the piece on limitations on the main page. If you are creating a lower budget build with older hardware your best experience with this project will be if you can copy an already sync'd blockchain from your main PC/Laptop to give your single board computer a good head-start. It is super simple to do with free software such as [WinSCP (free)](https://winscp.net/eng/index.php). Just drag and drop over your network.
+
+The next cheapest and best performance upgrade for the money you can do is to ditch MicroSDs at the first opportunity. Where possible if your device can support "USB boot" so everything (Operating system and blockchain) can be all loaded onto USB storage then your system will last longer and run faster. USB2 is faster than MicroSD and USB3 is best. HDD is better than MicroSD, and SSDs and NVMe's are best. It's all down to cost.
+In most cases you can use your standard SD card imaging software to write as you usually do but to a USB drive instead. Just google for the instructions for your hardware.
