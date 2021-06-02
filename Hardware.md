@@ -13,6 +13,7 @@ As of April 2020 PiNode-XMR can be built on top of any ARM based single board co
 | Raspberry Pi 3b+| [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 8hrs|        |
 | Raspberry Pi 4  | [Raspbian Buster lite 2020-02-13](https://www.raspberrypi.org/downloads/raspbian/)   | ✅ | ✅ |Approx 4hrs|         |
 | Rock 64 | [buster_current](https://dl.armbian.com/rock64/)  | ✅| ✅|Approx 4 hrs | Requires 4GB RAM (For 2GB model, enable swap file must be selected in install menu)|
+| RockPro64 | [buster_current](https://www.armbian.com/rockpro64/)  | ✅| ✅|Approx 4 hrs | Community user ENashton reports kernel v5.10 gives display errors, solved issue by using older Buster 4.4y|
 | Odroid XU4      | [Buster_current_5.4.28_minimal](https://dl.armbian.com/odroidxu4/) | ✅ | ✅ |Approx 4hrs|    |
 | Odroid HC1      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
 | Odroid HC2      | [Buster_current_5.4.y_minimal](https://www.armbian.com/odroid-hc1/#kernels-archive-all) | ✅ | ✅ |Approx 4hrs|  https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
