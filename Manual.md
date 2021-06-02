@@ -176,6 +176,13 @@ Welcome to the PiNode-XMR community!
 
 ![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Install-Complete.png)
 
+
+## Community made Videos
+
+Motherland Engineering has made this quirky and helpful video showing the setup and some troubleshooting steps for those that like this format and examples. A big thanks for his contribution!
+
+[![Motherland Engineering Video](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/motherlandEngineering.png)](https://youtu.be/riK8t_4llXw)
+
 ## Downloads
 #### Download PiNode-XMR disk image for Raspberry Pi 3b+ & 4
 If using a Raspberry Pi you may use the pre-installed disk image. The PiNode-XMR image is available to download as-is. Meaning it is un-compressed and ready to write using the same method you would for any other disk image. 
