@@ -20,17 +20,17 @@ Certificates are needed so encrypted communication can take place between your n
 
 Monero-LWS will be monitored by systemd. You will be asked if you would like the service to be run at system boot. You can also select to start the service immediately.
 
-The Monero-LWS service can be found in the "System Monitor" section of the Web-UI for easy viewing of its status like every other PiNodeXMR service.
+The Monero-LWS service status can be found in the "System Monitor" section of the Web-UI for easy viewing.
 
 ## Interacting
 
 The tool comes in two parts.
 
-With the Monero-LWS service running the accompanying Admin tool can specify which Monero Address and View key pairs you would like to monitor. You can add many address/view-key pairs.
+With the Monero-LWS service running, the accompanying Admin tool can specify which Monero Address and View key pairs you would like to monitor. You can add many address/view-key pairs.
 
 To add a wallet to monitor select "Monero-LWS Admin" from the terminal menu.
 
-These steps support copy/paste, but check the info is correct.
+These steps support copy/paste, please check the info is correct.
 
 ![walletAdd](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/lwsWalletAdd.png)
 
@@ -66,7 +66,7 @@ For simplicity I recommend using WinSCP to view and transfer these files (it's f
 
 Copy the "cert.pem" file from PiNodeXMR as shown above to your PC.
 
-Then use your system search bar (bottom left) for "cerificate" and select "Manage Computer Certificates"
+Then use your system search bar (bottom left) for "certificate" and select "Manage Computer Certificates"
 
 ![Win search cert](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/winAddCert2.png)
 
