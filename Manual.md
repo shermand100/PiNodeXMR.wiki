@@ -85,12 +85,14 @@ Dan
   * [Port Forwarding](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#port-forwarding)
   
 ## Features:
-* 5 Node modes (click to start)
-  * Private Node
-  * tor bridging Node - routes your transactions through the tor network
-  * I2P bridging Node - routes your transactions through the I2P network
-  * Public Node - Using new RPC payment feature
+* 7 Node modes (click to start)
+  * Private Node - RPC password protected for your exclusive use
+  * Public Node - Allow the public to broadcast their tx's through your node.
+  * Public RPC Pay Node - Using new RPC payment feature
   * Private Node - with mining (For education/experiment only)
+  * tor Private bridging Node - routes your transactions through the tor network (RPC password protected)
+  * tor Public bridging Node - routes your transactions through the tor network (Restricted public access allowed)
+  * I2P bridging Node - routes your transactions through the I2P network
 * Simple control with Web-UI
   * View Monero node and hardware status
   * Control bandwidth, connection limits and RPC port
@@ -99,6 +101,7 @@ Dan
   * Monerod log file view page
 * Monero Block Explorer [Github - onion-monero-blockchain-explorer](https://github.com/moneroexamples/onion-monero-blockchain-explorer)
 * Easy setup menu for config of passwords and Updates.
+* Monero-LWS - Lightweight wallet tool scans blocks for tx outputs that belong to you. Can allow for instantaneous wallet sync (with compatible wallet).
 * Additional tools
   * raspi-config (Hardware and Wifi settings pre-built into PiNode-XMR menu
   * Agnostics - SD Card read/write health checker included
@@ -299,7 +302,7 @@ I'll also take this opportunity to mention that most of the displays of Node and
 This is the main page for starting/stopping and setting variables on your node. It can either be started as a Clearnet Private/Public,tor or Mining node, and you may switch between modes as you wish. The node has memory, so if power is lost and restored the node will reboot and continue in the mode it was last set, hence the wording on the Node Status page to remind you what you last clicked.
 
 ### Clearnet Nodes
-![Clearnet Nodes](Screenshots/clearnet.png)
+![Clearnet Nodes](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/clearnet.png)
 
 These nodes will broadcast all transactions over IPv4.
 
@@ -314,7 +317,7 @@ Stop the current service before starting a new one.**
 
 ### Mining
 
-![Mining](Screenshots/mining.png)
+![Mining](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/mining.png)
 
 TBH this is a feature I expected people to ask for and it was simple enough to implement so it's included. The Raspberry Pi is absolutely unsuitable for this purpose, but there it is. 
 Enter your address on the right and the page will confirm submission with a read-back. Hit start (once all previous instances of the node have been stopped) and enjoy your sub 1H/s. Setting mining intensity (default 50%) can  be found in the build/developer notes at the end of this manual.
@@ -322,7 +325,7 @@ A final note on this, now I've updated to v2 of this project and RandomX has com
 
 ### Anonymity Nodes
 
-![Annonymity Nodes](Screenshots/anonymity.png)
+![Annonymity Nodes](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/anonymity.png)
 
 Run a private node that broadcasts your transactions over either Tor or I2P.
 
@@ -333,7 +336,7 @@ Run a private node that broadcasts your transactions over either Tor or I2P.
  
  ### Global Settings
 
-![Global Settings](Screenshots/global_settings.png)
+![Global Settings](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/global_settings.png)
 
 - *RPC Port:* Here you can set the *unrestricted* RPC port.
 
@@ -483,6 +486,8 @@ This can be used is you have blockchain transaction errors preventing you from c
 ## Install tor
 From v3 of PiNode-XMR tor is no longer installed by default due the potential for a user to encounter trouble from censorship, political or legal issues in their country. Therefore use this option to add the tool and enable the tor mode on the web UI. Once installed see https://github.com/shermand100/pinode-xmr#tor below for how it works, and how it affects your privacy.
 
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `When tor is installed it creates hidden service rules that bind service redirects to your device local IP. For this reason it is usually required for you to set your device local IP to "STATIC" in your router settings`
+
 ## tor NYX
 Is a bandwidth monitoring utility for tor, (Previously tor-arm).
 
@@ -561,7 +566,7 @@ The IP address or hostname if you use Dynamic DNS points to your router. If you 
 
 Depending on which mode you started the node in above you will want to open different ports (assuming you didn't change the defualt port values):
 
-* Prive Node: Forward port **18081**
+* Private Node: Forward port **18081**
 * Public Node (Free External RPC): Forward port **18089**
 * Public Node (Requires RPC Pay): Forward port **18083**
 
