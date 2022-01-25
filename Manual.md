@@ -417,18 +417,20 @@ This password/username combo is used to connect your wallet to this node.
 
 ### USB storage setup
 
-For storage the ideal configuration is to have your OS and PiNode-XMR on your standard media that your device supports, then have the monero blockchain separately on a USB SSD. This has been proven to have faster sync times.
+This tool is for users that have their OS on a microSD card and want the blockchain on an additional USB device. _A note here that on most devices it is possible to have everything (OS and Blockchain) on a USB device and not use a microSD at all!_ 
 
-However this menu option will allow you to store the blockchain on any USB device over 100GB. It will run several checks, and on your command format (wipe) the drive and mount it for use with the PiNode-XMR. It also labels the drive "XMRBLOCKCHAIN" and can be re-detected by PiNode-XMR future installs so should the worst happen and your SD card fail, on installing a new PiNode-XMR it should detect the configured drive and continue.
+This menu option will allow you to store the blockchain on any USB device over 100GB. It will run several checks, and on your command format (wipe) the drive and mount it for use with the PiNode-XMR. It also labels the drive "XMRBLOCKCHAIN" and can be re-detected by PiNode-XMR future installs so should the worst happen and your SD card fail, on installing a new PiNode-XMR it should detect the configured drive and continue.
 
 *Notes on USB storage - *
 
+To import a USB device configure elsewhere into PiNodeXMR simply label the drive "XMRBLOCKCHAIN". Add the blockchain with the lmdb directory at the top level of the drive. PiNodeXMR should be able to detect NTFS,EXT4 and UDF drive formats and mount the drive accordingly.
+
 The entire drive will be used for PiNode-XMR, this helper doesn't have the facility for multiple partitions. You are welcome to make your own partitions from the command line, just be sure to mount the blockchain partition to ~/.bitmonero, and if you want to auto-mount of boot, add the UUID of the partition to /etc/fstab
 
-As of PiNode-XMR V3.##.## a new filesystem format is used which greatly improves compatability accross operating systems. This has been made possobile thanks to JElchison and the [format-udf project](https://github.com/JElchison/format-udf).
-The new script will still detect the legacy ext4 filesystems from previous versions however the newer system is now UDF. This has the advantage of being detected accross all major OS's. This allows you to copy your blockchain onto this configured USB device from another source, PiNodeXMR will then detect and use it. JElchison's project creates a fake MBR on your device which is self contained within sd#1 partition itself. Very clever, and meets requirements of both Microsoft and Apple systems.
+As of PiNode-XMR V3.##.## a filesystem format is available which greatly improves compatibility across operating systems. This has been made possible thanks to JElchison and the [format-udf project](https://github.com/JElchison/format-udf).
+The new script will still detect the legacy ext4 filesystems from previous versions however the newer system is now UDF. This has the advantage of being detected across all major OS's. This allows you to copy your blockchain onto this configured USB device from another source, PiNodeXMR will then detect and use it. JElchison's project creates a fake MBR on your device which is self contained within sd#1 partition itself. Very clever, and meets requirements of both Microsoft and Apple systems.
 
-To import a blockchain simply add the a whole LMDB diretory to the top level of the device. Ensure you trust the blockchain's source.
+To import a blockchain simply add the a whole LMDB directory to the top level of the device. Ensure you trust the blockchain's source.
 
 ### Agnostics - SD card health checker
 A new tool for checking SD card read/write sequential and random speeds. It has some performance targets set into it and will inform you whether or not you meet those targets via PASS/FAIL.
