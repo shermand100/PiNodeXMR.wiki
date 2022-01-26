@@ -76,7 +76,7 @@ Follow through the wizard and "browse" for the cert.pem file you copied from PiN
 
 ![](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/winAddCert1.png)
 
-With the certificate installed your MyMonero wallet can connect securely to your node, sync free!
+With the certificate installed (and restart Windows) your MyMonero wallet can connect securely to your node, sync free!
 
 ### For Android
 
