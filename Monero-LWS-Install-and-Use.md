@@ -1,5 +1,8 @@
 # Monero-LWS
 
+## Warning - (March 2022) Bugs have been found that affect users Privacy and possible view key disclosure via MyMonero apps for this LWS system. For context see here: https://github.com/vtnerd/monero-lws/pull/30 
+Fixes are being progressed and tested, hopefully a workable solution is released soon.
+
 Monero-LWS has been added as a service to PiNodeXMR. This allows a Monero node to constantly monitor for new outputs (transactions) that belong to a node operators wallet. When the node owner connects their wallet, synchronisation is near instantaneous, ideal for spending whilst on the move. No more waiting a minute or two for your wallet to catch up. Currently the "MyMonero" wallet for Windows and Android is tested and confirmed as working. (iOS MyMonero should work too but I don't have the hardware to test this. If you find it also works please get in touch).
 
 This has been made possible by implementing [VTNerd's project "Monero-LWS"](https://github.com/vtnerd/monero-lws)
