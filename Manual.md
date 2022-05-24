@@ -43,8 +43,7 @@ Dan
    * [Features List](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#features)
    * [Hardware Requirements](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#hardware-requirements)
    * [Installing - Open Source (option 1)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#installing)
-      * [Raspberry Pi Self Install](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#raspberry-pi)
-      * [Installing on all other devices - via Armbian Debian Buster OS](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#all-other-devices---armbian-debian-buster-os)
+      * [All Devices Self Install](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#all-devices)
    * [Download - Pre-Configured Disk Image (option 2)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#downloads)
    * [Setup](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#setup)
 * [Web-UI: Getting started & General Usage](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#web-ui-starting-your-node-and-general-usage)
@@ -170,70 +169,24 @@ Motherland Engineering has made this quirky and helpful video showing the setup 
 
 ## Downloads
 #### Download PiNode-XMR disk image for Raspberry Pi 3b+ & 4
-If using a Raspberry Pi you may use the pre-installed disk image. The PiNode-XMR image is available to download as-is. Meaning it is un-compressed and ready to write using the same method you would for any other disk image. 
+If using a Raspberry Pi you may use the pre-installed disk image. The PiNode-XMR image is available to download as-is. Meaning it is un-compressed and ready to write using the same method you would for any other disk image. On first boot the image should expand to fill the device it is written to.
 
 ____
 #### Direct Downloads
 
-[Download PiNodeXMR v4.21.01 Base image for Raspberry Pi3B/4](https://drive.google.com/file/d/13CiIJ2TrZ5nxdwLto2OKcuowzq1v7-b5/view?usp=sharing) 7GB
+[Download PiNodeXMR v5.22.04 Base image for Raspberry Pi3B/4](https://drive.google.com/file/d/13CiIJ2TrZ5nxdwLto2OKcuowzq1v7-b5/view?usp=sharing) 10GB
 
 
-Name: PiNodeXMR-v4.21.01.img
+Name: PiNodeXMR-v52204-Pi-10G.img
 
-Size: 7088381952 bytes (6760 MiB)
+Size: 10807705600 bytes (10 GiB)
 
-SHA256: BE0531C90EAE4D3D768D10826AF09084270475CB78E77793CBA5D7B304C73C99
-
-____
-
-[Download PiNodeXMR v4.21.01 Pre-sync'd and Pruned disk image to block 2278908 for Raspberry Pi 3B/4](https://drive.google.com/file/d/15OnZMx8M0bsgUN4W6-h7mg9fWLsOUzVk/view?usp=sharing) 40GB
-
-Name: PiNodeXMR-v4.21.01-prunedToBlock2278908.img
-
-Size: 43458240512 bytes (40 GiB)
-
-SHA256: 202FAA2BF71EC1A2914A216E48F95C2C3EB9F1C0677124AD37B516A276CFE2B2
+SHA256: 5D4BCCCC242FDAF069DE652B7C48221E4A4779ED6647158103002C9CEFB4FA8A
 
 ____
 
-#### Torrent downloads [magnet links]
 
-[Download PiNodeXMR v4.21.01 Base image for Raspberry Pi3B/4] 2.3GB
-
-```
-magnet:?xt=urn:btih:bdfdf0ef3b94e4a8aa15dd2a0ed17aafb0243d74&dn=PiNodeXMR-v4.21.01.zip&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce
-
-```
-
-Name: PiNodeXMR-v4.21.01.zip
-
-Size: 2437957944 bytes (2325 MiB)
-
-SHA256: 74CC71A0202834E972678587E7B5875CDF383FD927B00A7419CB355F2DE55252
-
-*Note, this is the hash for the zipped/compressed file. Once extracted the image can be verified with the direct download .img hash if you choose to. Torrent files kindly provided by JackieCat.
-
-____
-
-[Download PiNodeXMR v4.21.01 Pre-sync'd and Pruned disk image to block 2278908 for Raspberry Pi 3B/4] 28.2GB
-
-```
-[magnet:?xt=urn:btih:494ca720db6053f892393aebc9c9129a1323def4&dn=PiNodeXMR-v4.21.01-prunedToBlock2278908.zip&tr=udp%3a%2f%2f9.rarbg.to%3a2710%2fannounce&tr=udp%3a%2f%2f9.rarbg.me%3a2710%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.internetwarriors.net%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.cyberia.is%3a6969%2fannounce&tr=udp%3a%2f%2fexodus.desync.com%3a6969%2fannounce&tr=udp%3a%2f%2f3rt.tace.ru%3a60889%2fannounce&tr=http%3a%2f%2f5rt.tace.ru%3a60889%2fannounce&tr=udp%3a%2f%2fexplodie.org%3a6969%2fannounce&tr=udp%3a%2f%2fp4p.arenabg.ch%3a1337%2fannounce&tr=http%3a%2f%2fp4p.arenabg.com%3a1337%2fannounce&tr=udp%3a%2f%2ftracker2.itzmx.com%3a6961%2fannounce&tr=udp%3a%2f%2f47.ip-51-68-199.eu%3a6969%2fannounce&tr=http%3a%2f%2fopen.acgnxtracker.com%3a80%2fannounce&tr=udp%3a%2f%2fwww.torrent.eu.org%3a451%2fannounce&tr=udp%3a%2f%2ftracker.torrent.eu.org%3a451%2fannounce&tr=udp%3a%2f%2ftracker.tiny-vps.com%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.ds.is%3a6969%2fannounce&tr=udp%3a%2f%2fopen.stealth.si%3a80%2fannounce&tr=http%3a%2f%2fopentracker.i2p.rocks]
-
-```
-
-Name: PiNodeXMR-v4.21.01-prunedToBlock2278908.zip
-
-Size: 30350869562 bytes
-
-SHA256: EEA83A2D15BA0B65267999D514821E7F67622D3003F3FC69C428057625E4376B
-
-
-*Note, this is the hash for the zipped/compressed file. Once extracted the image can be verified with the direct download .img hash if you choose to. Torrent files kindly provided by JackieCat.
-
-____
-
-For those that are new to writing Raspberry Pi image files these free programs will get you started:
+For those that are new to writing image files these free programs will get you started:
 
 1. Format the micro-sd card. For all users I recommend [SDFormatter](https://www.sdcard.org/downloads/formatter/)
 2. Write the image file to the formatted card. 
@@ -251,7 +204,7 @@ During this process it will restart itself and will pause for 120 seconds. This 
 
 Every subsequent power-on event will skip this step and immediately run the Monero software without delay in the condition it was last run in, Clearnet/tor/Mining. Pruned or not.
 
-Your Web-UI should be available on pinodexmr.local from your browsers address bar. If not it may be required to enter the IP address of the Node into the web browser of a device . If you don't know how to find the IP address you can [read about some methods on the Raspberry Pi doc library.](https://www.raspberrypi.org/documentation/remote-access/ip-address.md) 
+Your Web-UI should be available on [pinodexmr.local](http://pinodexmr.local) from your browsers address bar. If not it may be required to enter the IP address of the Node into the web browser of a device . If you don't know how to find the IP address you can [read about some methods on the Raspberry Pi doc library.](https://www.raspberrypi.org/documentation/remote-access/ip-address.md) 
 
 When you enter this IP address into the web browser of a device on the same network as your Node you'll be presented with the following screen...
 
@@ -264,8 +217,6 @@ Username: pinodexmr
 
 Password: PiNodeXMR
 
-*Note: Armbian users may have already set a different password*
-
 ![PiNode-XMR web terminal](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Welcome_screen.png)
 
 If this is your devices first boot then follow the select "System Settings" and the two password setting options should be used for "Master" and "RPC". 
@@ -275,7 +226,7 @@ Once the passwords are set the device is yours. Head back to the Web UI to start
 ## Web-UI: Starting your Node and General Usage
 
 ### Welcome page -
-I won't duplicate the homepage screenshot used above as there's not a lot to say about it apart from the PiNode-XMR version number (presented version#.YY.MM). However a shout out to the guys at https://designmodo.com/ for the template of the Web-UI. Their template has made this build much quicker. Check out their site if you're ever in the need of an interface for a project.
+I won't duplicate the homepage screenshot used above as there's not a lot to say about it apart from the PiNode-XMR version number (presented version#.YY.MM).
 
 I'll also take this opportunity to mention that most of the displays of Node and Hardware data within all the UI are updated every 60 seconds (with the exception of the 'storage usage' section on the 'Node Status' page which updates every 4 hours), so in most cases hammering the refresh button won't provide new data until it is sourced and processed in the background.
 
@@ -313,8 +264,7 @@ Run a private node that broadcasts your transactions over either Tor or I2P.
 
 **To use either of these modes you must first install the relevant option via the [web terminal](#extra-network-tools)**
 
-- *TOR:* When you choose to install tor PiNode-XMR generates a unique tor onion hostname to you for your hidden service. It is displayed here as "Public Address". The one trick here is that you need to add a seed node for your first hop to the network. To quote the [official documentation](https://monerodocs.org/infrastructure/tor-onion-p2p-seed-nodes/):
- >Your monero daemon will discover other P2P nodes but it needs to start somewhere. These starting nodes are known as "seed nodes". For clearnet the seed nodes are hardcoded in the software so no configuration is needed.
+- *TOR:* When you choose to install tor PiNode-XMR generates a unique tor onion hostname to you for your hidden service. It is displayed here as "Public Address". Tor and I2P seed nodes are now hardcoded into Monero so your Web-UI will no longer have the 'Add Peer' option to avoid confusion for beginners. 
  
  ### Global Settings
 
@@ -364,7 +314,7 @@ That list of nodes is viewable in full at the bottom of the page.
 
 ![Log](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/logs.png)
 
-A 5 MB rolling log is kept here. Should you suspect your node is not performing as it should you may find a clue as to why here. I strongly suggest that if you find [WARN] flags here that you consult google first. Monero is plenty developed by now that most questions have been answered by other users, and most warnings (once investigated of course) can be safely ignored and are connection related as peers drop off the network.
+A selection of logs are available here. Debug.log is the system log for any PiNodeXMR installs/updates. If PiNodeXMR fails to behave as expected this may help. Each of the other features logs should be viewable via the log-io button for live streaming. If after starting a feature you don't see the log stream, use the log-io restart button, sometimes it needs a nudge. I strongly suggest that if you find Monero [WARN] flags in the logs you consult google first. Monero is plenty developed by now that most questions have been answered by other users, and most warnings (once investigated of course) can be safely ignored and are connection related as peers drop off the network.
 
 ## Web-Terminal: & Main System Menu
 
@@ -372,8 +322,8 @@ A 5 MB rolling log is kept here. Should you suspect your node is not performing 
 
 ![System-Settings](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/system-settings.png)
 
-### Raspi-config - Hardware management
- Here are the standard hardware config options that the Raspbian OS provides. A detailed explanation of each feature is best found at the official Raspbery Pi pages: https://www.raspberrypi.org/documentation/configuration/
+### Armbian-config - Hardware management
+ Here are the standard hardware config options that the OS provides. A detailed explanation of each feature is best found at the official Raspbery Pi pages: https://www.raspberrypi.org/documentation/configuration/
 
 However - some special notes on Wifi and the PiNode-XMR
 
@@ -409,8 +359,8 @@ To import a USB device configure elsewhere into PiNodeXMR simply label the drive
 
 The entire drive will be used for PiNode-XMR, this helper doesn't have the facility for multiple partitions. You are welcome to make your own partitions from the command line, just be sure to mount the blockchain partition to ~/.bitmonero, and if you want to auto-mount of boot, add the UUID of the partition to /etc/fstab
 
-As of PiNode-XMR V3.##.## a filesystem format is available which greatly improves compatibility across operating systems. This has been made possible thanks to JElchison and the [format-udf project](https://github.com/JElchison/format-udf).
-The new script will still detect the legacy ext4 filesystems from previous versions however the newer system is now UDF. This has the advantage of being detected across all major OS's. This allows you to copy your blockchain onto this configured USB device from another source, PiNodeXMR will then detect and use it. JElchison's project creates a fake MBR on your device which is self contained within sd#1 partition itself. Very clever, and meets requirements of both Microsoft and Apple systems.
+~~As of PiNode-XMR V3.##.## a filesystem format is available which greatly improves compatibility across operating systems. This has been made possible thanks to JElchison and the [format-udf project](https://github.com/JElchison/format-udf).
+The new script will still detect the legacy ext4 filesystems from previous versions however the newer system is now UDF. This has the advantage of being detected across all major OS's. This allows you to copy your blockchain onto this configured USB device from another source, PiNodeXMR will then detect and use it. JElchison's project creates a fake MBR on your device which is self contained within sd#1 partition itself. Very clever, and meets requirements of both Microsoft and Apple systems.~~ UDF has been dropped by PiNodeXMR, it had it's use for compatibility but was slow. We now use NTFS and EXT4. UDF is still backwards compatible for previous users but new configuration is not possible.
 
 To import a blockchain simply add the a whole LMDB directory to the top level of the device. Ensure you trust the blockchain's source.
 
