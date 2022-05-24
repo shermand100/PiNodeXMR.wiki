@@ -5,6 +5,22 @@ Examples:
 * Version 2 and before - 2.12.19 - Major-Version.Month.Year
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
+## 5.22.04
+* Complete re-build of file structure for easier auditing and user readability. Aim to improve ease of contributing.
+* Many scripts use appropriate functions to minimise repetition of code and improve clarity. All PiNodeXMR functions are defined with prefix "fn_" for clarity of behaviour.
+* PiNodeXMR now built on top of Ubuntu Server 22.04 LTS to avoid previous 2 year Debian cycle which caused severe issues. PiNodeXMR should continue to be stable until 2027.
+* PiNodeXMR - "Light Mode" added. Older devices unlikely to be able to build Monero from source. "Light" mode instead gets pre-built Monero Binary from get.monero.org and downloads appropriate 32/64bit release for device ARCH. Due to use of pre-built binary P2Pool and block explorer are disabled.
+* Add P2Pool. ZMQ port 18083 added to start commands to allow this to link.
+* Add log-io. This is a node.js based app that allows live stream of log files and so monitoring of all key features.
+* Logs Web-UI improved with greater selection and downloads.
+* UDF file format removed due to slow performance, backwards compatibility remains for migrating v4 users.
+* USB mount script improved for NVMe drive support
+* CUSTOM Monero Node Mode - An opportunity for a user to define their own Monero Node function and flags with examples as prompts.
+* Remove --add-peer from Tor and I2P as seeds are Hard Coded into Monero.
+* Systemd services are far more explicit. Greater use of service enable/disable to control restart of service on system boot rather than custom script.
+
+
+
 ## 4.21.04
 * Monero 0.17.2.0
 * Tor hidden service config improved to allow RPC on 18081, and P2P on 18080. Allows for using PiNodeXMR as a seed peer.
