@@ -1,6 +1,6 @@
 ![PiNode-XMR logo](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
-# User Manual v4.21.04-Open-Build		
-#### Self Install Open Source Build for Raspbian (Raspberry Pi) & Armbian Debian Buster (For all other devices)
+# User Manual v5.22.04-Open-Build		
+#### Self Install Open Source Build for PiNodeXMR based on Ubuntu Server 22.04 LTS (All devices)
 or
 #### Pre assembled disk images available for download (Raspberry Pi 3b+ & 4)
 
@@ -8,6 +8,7 @@ or
 
 * [Redit.com/r/PiNode](https://www.reddit.com/r/pinode/)
 * Telegram group PiNode-XMR [t.me/PiNodeXMR](https://t.me/PiNodeXMR)
+* [support@pinode.co.uk](mailto:support@pinode.co.uk)
 
 *Hosting large image files such as the pre-sync'd version does come with it's costs. If you like the project or found the images helpful any contribution would be gratefully received:*
 
@@ -135,14 +136,16 @@ A final point on the hardware. This node is designed to be used 'headless'. The 
 
 ## Installing
 ### Self Install scripts
-This project can now self install on top of an Armbian Debian OS in an effort to become completely Open Source (my disk images require you to trust me). This is a better alternative for everyone.
+This project can now self install on top of Ubuntu Server LTS OS in an effort to become completely Open Source (my disk images require you to trust me). This is a better alternative for everyone.
+Where possible use Ubuntu Server 22.04 LTS. This is available for most devices, however older or lesser supported devices have had success with 20.05 & 21.08.
 
 **Important - this project is intended to convert your device into a dedicated Monero node from a clean OS. Running this script on top of anything else existing on the device will likely overwrite it in an unrecoverable manner**
 
-![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/OS-Select.png)
+![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/OS-Select.gif)
 
-### Raspberry Pi
-Install your Raspbian OS as usual but ensure to install the "Minimal/Lite" version (No GUI) and ideally SSH into it as user `pi` and enter
+### All Devices
+Install your Ubuntu disk image as usual and ideally SSH into it. Raspberry Pi users often find their username password is 'pi' and 'raspberry' by default. Other users that have sourced their device's Ubuntu OS from elsewhere (not Raspberry Pi) may find their login is User:'ubuntu' & Pass:'ubuntu'. Once logged in they can proceed with the PiNodeXMR install command below. 
+If you log in first time with User:'root' & Pass:'1234' create a user called 'ubuntu' when prompted before running the install command.  
 
 `wget -O - https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/master/Install-PiNode-XMR.sh | bash`
 
@@ -154,30 +157,9 @@ Stage 1 sets up the environment for user 'pinodexmr', security and network. Once
 
 Stage 2 once rebooted. Log back in with user `pinodexmr` and password `PiNodeXMR` and the script will continue to install. No further interaction is required. However the process of compiling Monero from source is lengthy and resource intensive. For Pi 3b+ expect ~8hours for completion, for Pi 4 ~4hours.
 
-
-
-### All other devices - Armbian Debian Buster OS
-
-
-Install the official Armbian Debian Buster OS, minimal or lite if available for your device. Perform normal first login actions, usually user: `root` and password `1234`.
-
-**Create user** `pinodexmr` with a password of your choice. (this is essential, all lower case, as shown to the left)
-
-Then to install, whilst still logged in as root, simply enter:
-
-`wget -O - https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/master/Install-PiNode-XMR.sh | bash`
-
-And make your `Armbian` selection.
-
-It will perform it's security and network actions as root. Then it will ask you if your device requires a swap file. You will require one if your device has less than 2GB of RAM for the Monero compilation later.
-
-The device will then reboot and require you to login as `pinodexmr`. Installation will resume automatically, which for this last stage takes several hours dependent on the power of device.
-
-Once complete you'll be presented with the screen below, and your device will do it's final reboot. You can now proceed directly to the [Web-UI and password setup section of this page](https://github.com/monero-ecosystem/PiNode-XMR#setup) for an overview of how to navigate PiNode-XMR. Just ensure before starting your node you set a new RPC username and password from the web terminal menu, a local time-zone may also need setting.
-
 Welcome to the PiNode-XMR community!
 
-![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Install-Complete.png)
+![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Install-Complete.gif)
 
 
 ## Community made Videos
