@@ -10,7 +10,7 @@ As of April 2020 PiNode-XMR can be built on top of any ARM based single board co
 
 | Device          | Base disk Image | Tested?|   Status  | Build time        | Notes |
 | :--------------:| :-------------: |:------:| :------:  |:-----------------:|:-----:|
-| Raspberry Pi 3b+| [Ubuntu Server 22.04 LTS 64bit](https://ubuntu.com/download/raspberry-pi)   | ✅ | ✅ |Approx 8hrs|        |
+| Raspberry Pi 3b+| [Ubuntu Server 22.04 LTS 32bit](https://ubuntu.com/download/raspberry-pi)   | ✅ | ✅ |Approx 8hrs|     32bit OS Req for Pi3   |
 | Raspberry Pi 4  | [Ubuntu Server 22.04 LTS 64bit](https://ubuntu.com/download/raspberry-pi)   | ✅ | ✅ |Approx 4hrs|         |
 | Rock 64 | [Armbian_20.05.1_Rock64_focal_current_5.4.43 or Armbian_21.08.1_Rock64_focal_current_5.10.60](https://www.armbian.com/rock64/)  | ✅| ✅|Approx 4 hrs | Requires 4GB RAM. For 2GB model, enable swap file must be selected in install menu. Disk images may be found in 'Archived' section of Download page.|
 | RockPro64 | [Armbian_22.02_Rockpro64_jammy_5.16](https://www.armbian.com/rockpro64/)  | ✅| ✅|Approx 4 hrs | |
