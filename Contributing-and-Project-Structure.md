@@ -3,9 +3,9 @@
 
 This project can look daunting but I assure you it's not. We just don't use the github branches strictly as they were probably intended but it works for us at the moment.
 
-* [How does PiNodeXMR install itself?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#so-how-does-pinodexmr-install-itself)
-* [When I click "Start Node" What's happening?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#when-i-click-a-start-node-button-whats-going-on)
-* [When I select "Update Monero" How does it do that?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#when-i-select-update-monero-from-the-terminal-menu-whats-happening)
+* [How does PiNodeXMR install itself?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#so-how-does-pinodexmr-install-itself)
+* [When I click "Start Node" What's happening?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#when-i-click-a-start-node-button-whats-going-on)
+* [When I select "Update Monero" How does it do that?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#when-i-select-update-monero-from-the-terminal-menu-whats-happening)
 
 **Master** holds our highest level variables that PiNodeXMR devices reach out to for updates. Things like the Monero project github release number (release_v0.18), latest PiNodeXMR, Monero, BlockExplorer or P2Pool version numbers. This allows me as the project manager to update these values when required so your device can compare against them to see if you can update. Master branch is used because these values are applicable to all PiNodeXMR devices, regardless of what OS the project is based on.
 There are then a few images on this branch for the purposes of hosting for the wiki or user support.
