@@ -3,6 +3,7 @@
 
 This project can look daunting but I assure you it's not. We just don't use the github branches strictly as they were probably intended but it works for us at the moment.
 
+View images in new tab to view text/zoom.
 * [How does PiNodeXMR install itself?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#so-how-does-pinodexmr-install-itself)
 * [When I click "Start Node" What's happening?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#when-i-click-a-start-node-button-whats-going-on)
 * [When I select "Update Monero" How does it do that?](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Contributing-and-Project-Structure#when-i-select-update-monero-from-the-terminal-menu-whats-happening)
