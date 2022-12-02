@@ -5,6 +5,16 @@ Examples:
 * Version 2 and before - 2.12.19 - Major-Version.Month.Year
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
+
+## 5.22.11
+* PWM Fan control scripts for devices with on board connection.
+* Updated Dark Theme for Web UI courtesy of Dave Regan
+* Add device Reset button to Web UI
+* Add option for p2pstate.bin deletion in settings menu (clears peer list)
+* Housekeeping and simplification of HTML dir for lightmode.
+* P2Pool v2.5
+
+
 ## 5.22.04
 * Complete re-build of file structure for easier auditing and user readability. Aim to improve ease of contributing.
 * Many scripts use appropriate functions to minimise repetition of code and improve clarity. All PiNodeXMR functions are defined with prefix "fn_" for clarity of behaviour.
