@@ -62,3 +62,39 @@ In it's simplest and cheapest form this will run on a Raspberry Pi with a 256GB 
 
 The next cheapest and best performance upgrade for the money you can do is to ditch MicroSDs at the first opportunity. Where possible if your device can support "USB boot" so everything (Operating system and blockchain) can be all loaded onto USB storage then your system will last longer and run faster. USB2 is faster than MicroSD and USB3 is best. HDD is better than MicroSD, and SSDs and NVMe's are best. It's all down to cost.
 In most cases you can use your standard SD card imaging software to write as you usually do but to a USB drive instead. Just google for the instructions for your hardware.
+
+# Example Hardware Build: -
+
+The below images are of my personal node, of which I believe is constructed from realistic parts (average budget and performance) available to anyone in the world. Total build less than $200.
+
+<p align="center">
+<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/IMG_20220826_112422.jpg" alt="RockPi 4 (1)" width=40% height=40%/>
+<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(2).jpg" alt="RockPi 4 (2)" width=40% height=40%/>
+<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(4).jpg" alt="RockPi 4 (1)" width=40% height=40%/>
+<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57.jpg" alt="RockPi 4 (2)" width=40% height=40%/>
+</p>
+
+Parts: (All links to https://shop.allnetchina.cn/)
+* [ROCK 4 MODEL A - BOARD ONLY (WITHOUT WLAN/ BLUETOOTH/ POE) 4GB ~$70](https://shop.allnetchina.cn/collections/rock-4/products/rock-pi-4-model-a-board-only-no-wlan-bluetooth-poe)
+Best budget option. Ethernet connection preferred for easy setup, if you upgrade to include wifi consider the device is within metal case so doesn't give best connection.
+* [EMMC 5.1 FOR ROCK 4 16GB ~$12](https://shop.allnetchina.cn/products/emmc-5-0-for-rock-pi-4-also-for-odroid)
+For OS storage
+* [EMMC TO USD BOARD ~$2](https://shop.allnetchina.cn/products/emmc-to-usd-board-for-rock-pi-4)
+* [ROCK PI 4A/4B/B+ - HEATSINK ~$8](https://shop.allnetchina.cn/products/heatsink-for-rock-pi-4)
+* [ECOPI STARTER ALUMINUM HOUSING FOR ROCK 4 A/ B/ A/B+ ~$15](https://shop.allnetchina.cn/products/ecopi-starter-aluminum-housing-for-rock-pi-4)
+Silver or Black
+* [ROCK 4X - M.2 EXTENSION BOARD V1.6 ~$10](https://shop.allnetchina.cn/products/rock-pi-4x-m-2-extension-board-v1-6)
+* [POWER SUPPLY ADAPTER QC 3.0 FOR ROCK PI 4 ~$7](https://shop.allnetchina.cn/products/power-supply-adapter-qc-3-0-for-rock-pi-4)
+* [USB 2.0 MALE TYPE A TO C 3A 1M FOR ROCK PI ~$3](https://shop.allnetchina.cn/products/usb-2-0-male-type-a-to-c-3a-1-5m-for-rock-pi-4)
+
+* A PCIe M.2 NVMe SSD is required. The Monero blockchain is currently 170GB in July 2023 (I bought a "Silicon Power PCIe M.2 NVMe SSD 256GB" drive for ~$50
+
+**Notes on the build: -**
+The above parts build the standard node WITHOUT the OLED display shown and should be possible by an average DIYer. Below is the remaining info to add a display and requires extra tooling and parts which is rather fiddly and not essential for the function of PiNodeXMR.
+
+The display is very common and can be purchased from any bulk/discount electronics retailer. I got mine from [Aliexpress](https://www.aliexpress.com/item/1005005237675741.html) ~$3 as a 0.96 inch OLED 4PIN 7PIN IIC Serial White Display Module 128X64 I2C SSD1306
+
+The display is then bolted to the M.2 extension board with 12mm (trimmed to size) M2 (2mm thread) bolts and nuts used as risers for correct standoff.
+The display is wired with budget female to female Dupont GPIO wires, trimmed, soldered and heat-shrink re-insulated.
+
+An additional software tweak is then needed to run data to the display via I2C, message me for details if you intend to proceed with this step. I am happy to try and help but I consider this bit to be rather fickle with the drivers it accepts and so my help will be limited to pointing you to the repository I used and custom python script for the data and linking it. Adding the display is advanced for this project.
