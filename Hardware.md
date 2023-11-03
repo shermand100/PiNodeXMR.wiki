@@ -40,6 +40,18 @@ The following list of devices will require members of the community to participa
 
 # Considerations:
 
+### Storage Requirements
+
+As of Q4 2023 Monero Blockchain size is >180GB for a full node and a general rule of thumb is that it is growing 30GB per year.
+For a pruned node the general rule of thumb is that it is 1/3 the size of the comparable full node.
+
+Therefore right now in Nov 2023 a 256GB SSD may last until end 2025 as a full node before being full, but would continue it's life considerably if you afterwards opted for a pruned node. (By which time large SSDs will be cheaper anyway).
+
+The storage requirement for the PiNodeXMR OS is obviously much lower. The largest/most bloated OS is Ubuntu server on Raspberry Pi at 10GB, but to allow additional space for growing logs, security upgrades and future enhancements to the PiNodeXMR project I'd recommend allowing 16GB for PiNodeXMR OS.
+
+If you intend to use the same storage for PiNodeXMR OS and blockchain storage a ~320GB device should be considered for full node.
+At an absolute barebones budget level a pruned Monero blockchain and PiNodeXMR system could operate on a 128GB MicroSD, but expect poor read/write performance and less than 24months lifespan of the card.
+
 ### Compatible USB Adapters when attaching HDD/SSD/NVMe
 
 [It's been highlighted](https://www.reddit.com/r/pinode/comments/m1s3dw/xmr_node_freezing_after_an_hour/) by a user that USB mounting and system freezing issues can be caused when a device such as a Raspberry Pi tries to use a data protocol for increased speeds on USB3 that some USB adapters can't support.
