@@ -6,6 +6,12 @@ Examples:
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
 
+## 5.24.01
+* Add integrated P2Pool status page for local mining pool stats.
+
+## 5.23.08
+* Add Eth XMR Atomic Swaps from AthenorLabs
+
 ## 5.22.11
 * PWM Fan control scripts for devices with on board connection.
 * Updated Dark Theme for Web UI courtesy of Dave Regan
