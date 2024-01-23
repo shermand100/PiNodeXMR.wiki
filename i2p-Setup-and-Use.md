@@ -11,12 +11,12 @@ From v4.x.x of PiNode-XMR i2p will be available as an optional anonymity network
 
 **1.** Proceed to the Setup menu found in the Web Terminal, and select "Extra Network Tools"
 
-![i2p install found in extra network tools](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_install.png)
+![i2p install found in extra network tools](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_install.png)
 
 Follow through the prompts:
 * When asked to set a username "pinodexmr" (without quotes) should be used.
 
-![i2p username](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_username.png)
+![i2p username](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_username.png)
 
 * Memory is fine at default 128
 * Set to run at boot
@@ -35,7 +35,7 @@ This will either bring you to the I2P Homepage or Welcome page. **It is good pra
 
 To do this go to http://pinodexmr.local:7657/welcome
 
-![i2p welcome page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_welcome_webui.png)
+![i2p welcome page](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_welcome_webui.png)
 
 And follow through it's basic setup.
 
@@ -45,20 +45,20 @@ And follow through it's basic setup.
 
 **3.** Completing the previous step will bring you to the i2p homepage.
 
-![i2p Home](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_home.png)
+![i2p Home](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_home.png)
 
-From here select "Hidden Services Manager" found in the center of the screen
+From here select "Hidden Services Manager" found in the centre of the screen
 
 Under the header of "I2P Hidden Services" we will select a new "Standard" hidden service, and click create.
 
-![standard hidden service](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_create_server1.png)
+![standard hidden service](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_create_server1.png)
 
 Which will bring us to the configuration of this service.
 Two values should be entered.
   * Service Name (Under "Name" heading).
   * Port (Under "Target" heading).
 
-![name and port setting](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_create_server2.png)
+![name and port setting](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_create_server2.png)
 
 The at the bottom of the page select "Save".
 
@@ -68,7 +68,7 @@ You new Hidden Service will be shown with it's unique .b32 address.
 
 **Click "Start" on the right-hand edge to start this new service.** Service running status is shown by a traffic light system of red, orange and green.
 
-![Hidden Service](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_create_server3.png)
+![Hidden Service](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_create_server3.png)
 
 Next we create a SOCKS5 tunnel for our outbound traffic.
 
@@ -76,13 +76,13 @@ Further down the "Hidden Services Manger" page, you'll find "I2P Client Tunnels"
 
 Select from the "New Client Tunnel" dropdown menu "SOCKS 4/4a/5" and click "Create"
 
-![SOCKS tunnel create1](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_create_sockstunnel1.png)
+![SOCKS tunnel create1](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_create_sockstunnel1.png)
 
 Again we are directed to the configuration page for this tunnel and two entries are required:
   * Tunnel Name (Under "Name" heading).
   * Port (Under "Access Point" heading).
 
-![SOCKS tunnel create2](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_create_sockstunnel2.png)
+![SOCKS tunnel create2](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_create_sockstunnel2.png)
 
 Once these are entered, at the bottom of the page click "Save".
 
@@ -99,7 +99,7 @@ _This tunnel may show it's status as orange until traffic is flowing through it 
 
 Here we will enter the settings from our i2p setup. Copy/paste these into the relevant boxes, then click outside of the box to save them. You will receive confirmation that the setting is saved via notification. The text box showing the current value will take a page refresh to change (this will be fixed soon).
 
-![i2p web ui](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_webui.png)
+![i2p web ui](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_webui.png)
 
 Seed peers are required for i2p operation. One seed peer can be nominated, which if online will share it's peer list with your node. These nodes were found on 08.08.2020 and may help you get started.
 
@@ -120,7 +120,7 @@ Alternatively Monero World lists some seed nodes https://moneroworld.com/
 
 Once these settings have been entered you are free to select to start the node and it can be monitored using the same status pages as a normal node, I2P connections will begin to appear alongside IPv4 in the connected nodes section. If after ~20mins you don't have i2p connections, try another seed node.
 
-![i2p working](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/i2p_working_connections.png)
+![i2p working](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/i2p_working_connections.png)
 
 
 ***
@@ -129,4 +129,4 @@ Once these settings have been entered you are free to select to start the node a
 
 The i2p interface has a huge amount of functionality and information available. To check connections to your services the "I2P Tunnel Summary" is a good page. It will confirm your working service and tunnel with connections.
 
-![tunnel summary](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/i2p%20setup/tunnel%20summary.png) 
+![tunnel summary](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/i2p%20setup/tunnel%20summary.png) 
