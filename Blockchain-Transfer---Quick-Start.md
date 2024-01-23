@@ -11,11 +11,11 @@ Although slightly slower than the copy/paste method below, this method gives som
 
 On the PiNodeXMR plug in your USB device. Then from the terminal settings menu, run the USB helper script.
 
-![USB Helper Animation](https://github.com/monero-ecosystem/PiNode-XMR/raw/master/Screenshots/USB%20Helper%20Example.gif)
+![USB Helper Animation](https://github.com/shermand100/PiNodeXMR/raw/master/Screenshots/USB%20Helper%20Example.gif)
 
 Once it is complete use the free program WinSCP to transfer the blockchain(entire lmdb folder to `/home/pinodexmr/.bitmonero`) with simple drag/drop.
 
-![Blockchain transfer](https://github.com/monero-ecosystem/PiNode-XMR/raw/master/Screenshots/BlockChain%20transfer%20example.gif)
+![Blockchain transfer](https://github.com/shermand100/PiNodeXMR/raw/master/Screenshots/BlockChain%20transfer%20example.gif)
 
 Once transferred that's it, you're good to start your node.
 
@@ -29,14 +29,14 @@ On the PiNodeXMR plug in your USB device. Then from the terminal settings menu, 
 
 _**If your blockchain is being copied from a Windows computer then select 'NTFS' not 'ext4' when prompted.**_
 
-![USB Helper Animation](https://github.com/monero-ecosystem/PiNode-XMR/raw/master/Screenshots/USB%20Helper%20Example.gif)
+![USB Helper Animation](https://github.com/shermand100/PiNodeXMR/raw/master/Screenshots/USB%20Helper%20Example.gif)
 
 Once this is complete, shut down your PiNodeXMR and remove the USB device.
 
 Insert the USB drive into your PC/Laptop.
 Copy the Blockchain 'LMDB' folder directly onto the USB drive...
 
-![Blockchain Copy Example](https://github.com/monero-ecosystem/PiNode-XMR/raw/master/Screenshots/Blockchain%20Copy%20Example.gif)
+![Blockchain Copy Example](https://github.com/shermand100/PiNodeXMR/raw/master/Screenshots/Blockchain%20Copy%20Example.gif)
 
 **_Note: In my example above I have my Blockchain in a custom location on my PC. By default on Windows the blockchain is dowloaded to `C:\ProgramData\bitmonero\lmdb` and is a hidden folder; but if you simply copy paste aforementioned path into your Windows explorer it will go to it._**
 
