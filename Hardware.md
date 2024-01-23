@@ -1,4 +1,4 @@
-![PiNode-XMR logo](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
+![PiNode-XMR logo](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
 
 # Hardware
 
@@ -13,10 +13,10 @@ As of April 2020 PiNode-XMR can be built on top of any ARM based single board co
 | Raspberry Pi 3b+| [Ubuntu Server 22.04 LTS 32bit](https://ubuntu.com/download/raspberry-pi)   | ✅ | ✅ |Approx 8hrs|     32bit OS Req for Pi3. This will allow use of BlockExplorer. No P2Pool.   |
 | Raspberry Pi 4  | [Ubuntu Server 22.04 LTS 64bit](https://ubuntu.com/download/raspberry-pi)   | ✅ | ✅ |Approx 4hrs|         |
 | Rock 64 | [Armbian_20.05.1_Rock64_focal_current_5.4.43 or Armbian_21.08.1_Rock64_focal_current_5.10.60](https://www.armbian.com/rock64/)  | ✅| ✅|Approx 4 hrs | Requires 4GB RAM. For 2GB model, enable swap file must be selected in install menu. Disk images may be found in 'Archived' section of Download page.|
-| RockPro64 | [Armbian_22.02_Rockpro64_jammy_5.16](https://www.armbian.com/rockpro64/)  | ✅| ✅|Approx 4 hrs |V.Rare cases of sync instability. See https://github.com/monero-ecosystem/PiNode-XMR/issues/88 |
+| RockPro64 | [Armbian_22.02_Rockpro64_jammy_5.16](https://www.armbian.com/rockpro64/)  | ✅| ✅|Approx 4 hrs |V.Rare cases of sync instability. See https://github.com/shermand100/PiNodeXMR/issues/88 |
 | Odroid XU4      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.4.y](https://www.armbian.com/odroid-xu4/) | ✅ | ✅ |Approx 4hrs (30mins light-mode)| 32bit device, Recommend light-mode.   |
-| Odroid HC1      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.4.y](https://www.armbian.com/odroid-xu4/) | ✅ | ✅ |Approx 4hrs (30mins light-mode)| 32bit device, Recommend light-mode. https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
-| Odroid HC2      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.4.y](https://www.armbian.com/odroid-xu4/) | ✅ | ✅ |Approx 4hrs (30mins light-mode)| 32bit device, Recommend light-mode. https://github.com/monero-ecosystem/PiNode-XMR/issues/17  |
+| Odroid HC1      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.4.y](https://www.armbian.com/odroid-xu4/) | ✅ | ✅ |Approx 4hrs (30mins light-mode)| 32bit device, Recommend light-mode. https://github.com/shermand100/PiNodeXMR/issues/17  |
+| Odroid HC2      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.4.y](https://www.armbian.com/odroid-xu4/) | ✅ | ✅ |Approx 4hrs (30mins light-mode)| 32bit device, Recommend light-mode. https://github.com/shermand100/PiNodeXMR/issues/17  |
 | Rock Pi 4      | [Armbian_22.05_Odroid XU4/HCx_jammy_5.15.y](https://www.armbian.com/rockpi4/) | ✅ | ✅ |Approx 4hrs|   |
 
 
@@ -34,7 +34,7 @@ The following list of devices will require members of the community to participa
 
 
 
-#### I'd love to hear from other users of their installation experience. Including devices not listed above or variants of. If you would like to contribute by being a tester please see [https://github.com/monero-ecosystem/PiNode-XMR/issues/3](https://github.com/monero-ecosystem/PiNode-XMR/issues/3) and leave your results there as a comment or the usual means via the PiNode-XMR [Reddit](https://www.reddit.com/r/pinode/) or [telegram](t.me/PiNodeXMR)
+#### I'd love to hear from other users of their installation experience. Including devices not listed above or variants of. If you would like to contribute by being a tester please see [https://github.com/shermand100/PiNodeXMR/issues/3](https://github.com/shermand100/PiNodeXMR/issues/3) and leave your results there as a comment or the usual means via the PiNode-XMR [Reddit](https://www.reddit.com/r/pinode/) or [telegram](t.me/PiNodeXMR)
 
 ***
 
@@ -80,10 +80,10 @@ In most cases you can use your standard SD card imaging software to write as you
 The below images are of my personal node, of which I believe is constructed from realistic parts (average budget and performance) available to anyone in the world. Total build less than $200.
 
 <p align="center">
-<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/IMG_20220826_112422.jpg" alt="RockPi 4 (1)" width=40% height=40%/>
-<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(2).jpg" alt="RockPi 4 (2)" width=40% height=40%/>
-<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(4).jpg" alt="RockPi 4 (1)" width=40% height=40%/>
-<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57.jpg" alt="RockPi 4 (2)" width=40% height=40%/>
+<img src="https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/RockPi/IMG_20220826_112422.jpg" alt="RockPi 4 (1)" width=40% height=40%/>
+<img src="https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(2).jpg" alt="RockPi 4 (2)" width=40% height=40%/>
+<img src="https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57%20(4).jpg" alt="RockPi 4 (1)" width=40% height=40%/>
+<img src="https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/RockPi/photo_2022-08-25_00-05-57.jpg" alt="RockPi 4 (2)" width=40% height=40%/>
 </p>
 
 Parts: (All links to https://shop.allnetchina.cn/)
