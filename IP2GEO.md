@@ -32,7 +32,7 @@ These data centres can be seen as red clusters on the maps that are produced.
 
 A sample of the results:
 
-![IP2Geo Sample](https://github.com/monero-ecosystem/PiNode-XMR/blob/Development-Raspbian/Screenshots/IP2GEO-sample.png)
+![IP2Geo Sample](https://github.com/shermand100/PiNodeXMR/blob/Development-Raspbian/Screenshots/IP2GEO-sample.png)
 
 As you can see the quality reduces as the map is brought in tighter on a location, and resolution cannot be increased any higher on a Raspi3 due to RAM limits.
 
