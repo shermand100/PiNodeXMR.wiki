@@ -1,5 +1,5 @@
-![PiNode-XMR logo](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
-# User Manual v5.22.04-Open-Build		
+![PiNode-XMR logo](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
+# User Manual v6.24.01-Open-Build		
 #### Self Install Open Source Build for PiNodeXMR based on Ubuntu Server 22.04 LTS (All devices)
 or
 #### Pre assembled disk images available for download (Raspberry Pi 3b+ & 4)
@@ -39,50 +39,50 @@ Dan
 
 ## Contents:
 
-* [Intro](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#intro--expectations)
-   * [Features List](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#features)
-   * [Hardware Requirements](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#hardware-requirements)
-   * [Installing - Open Source (option 1)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#installing)
-      * [All Devices Self Install](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#all-devices)
-   * [Download - Pre-Configured Disk Image (option 2)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#downloads)
-   * [Setup](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#setup)
-* [Web-UI: Getting started & General Usage](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#web-ui-starting-your-node-and-general-usage)
-   * [Welcome Page](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#welcome-page--)
-   * [Node Control & Starting Monero](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#node-control---starting-monero)
-   * [Node Status](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#node-status--)
-   * [Monero Blockchain Explorer](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#monero-blockchain-explorer)
-   * [Transaction Status](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#transaction-status)
-   * [Connection Status](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#connection-status)
-   * [Log](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#log)
-* [Web Terminal: Main System Menu](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#web-terminal--main-system-menu)
-     * [System Settings](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#system-settings)
-       * [Raspi-Config](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#raspi-config---hardware-management)
-       * [Master Login Password set](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#master-login-password)
-       * [Monero RPC password and user name set](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#monero-rpc-password-and-username)
-       * [USB Storage setup](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#usb-storage-setup)
-       * [SDCard Health Checker - via "Agnostics"](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#agnostics---sd-card-health-checker)
-     * [Update Tools](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#update-tools)
-       * [Update Monero](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#update-monero)
-       * [Update PiNode-XMR](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#update-pinode-xmr)
-       * [Update Blockchain Explorer](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#update-block-explorer)
-       * [Update background system dependencies](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#update-background-system-dependencies)
-     * [Node Tools](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#node-tools)
-       * [Start/Stop Blockchain Explorer](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#startstop-blockchain-explorer)
-       * [Prune Node](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#prune-node)
-       * [Pop Blocks](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#pop-blocks)
-     * [Extra Network Tools](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#extra-network-tools)
-       * [Install tor](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#install-tor)
-       * [View tor NYX - (network monitor)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#tor-nyx)
-       * [Install PiVPN](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#install-pivpn)
-       * [Install No-IP (Dynamic DNS)](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#noipcom-dynamic-dns)
+* [Intro](https://github.com/shermand100/PiNodeXMR/wiki/Manual#intro--expectations)
+   * [Features List](https://github.com/shermand100/PiNodeXMR/wiki/Manual#features)
+   * [Hardware Requirements](https://github.com/shermand100/PiNodeXMR/wiki/Manual#hardware-requirements)
+   * [Installing - Open Source (option 1)](https://github.com/shermand100/PiNodeXMR/wiki/Manual#installing)
+      * [All Devices Self Install](https://github.com/shermand100/PiNodeXMR/wiki/Manual#all-devices)
+   * [Download - Pre-Configured Disk Image (option 2)](https://github.com/shermand100/PiNodeXMR/wiki/Manual#downloads)
+   * [Setup](https://github.com/shermand100/PiNodeXMR/wiki/Manual#setup)
+* [Web-UI: Getting started & General Usage](https://github.com/shermand100/PiNodeXMR/wiki/Manual#web-ui-starting-your-node-and-general-usage)
+   * [Welcome Page](https://github.com/shermand100/PiNodeXMR/wiki/Manual#welcome-page--)
+   * [Node Control & Starting Monero](https://github.com/shermand100/PiNodeXMR/wiki/Manual#node-control---starting-monero)
+   * [Node Status](https://github.com/shermand100/PiNodeXMR/wiki/Manual#node-status--)
+   * [Monero Blockchain Explorer](https://github.com/shermand100/PiNodeXMR/wiki/Manual#monero-blockchain-explorer)
+   * [Transaction Status](https://github.com/shermand100/PiNodeXMR/wiki/Manual#transaction-status)
+   * [Connection Status](https://github.com/shermand100/PiNodeXMR/wiki/Manual#connection-status)
+   * [Log](https://github.com/shermand100/PiNodeXMR/wiki/Manual#log)
+* [Web Terminal: Main System Menu](https://github.com/shermand100/PiNodeXMR/wiki/Manual#web-terminal--main-system-menu)
+     * [System Settings](https://github.com/shermand100/PiNodeXMR/wiki/Manual#system-settings)
+       * [Raspi-Config](https://github.com/shermand100/PiNodeXMR/wiki/Manual#raspi-config---hardware-management)
+       * [Master Login Password set](https://github.com/shermand100/PiNodeXMR/wiki/Manual#master-login-password)
+       * [Monero RPC password and user name set](https://github.com/shermand100/PiNodeXMR/wiki/Manual#monero-rpc-password-and-username)
+       * [USB Storage setup](https://github.com/shermand100/PiNodeXMR/wiki/Manual#usb-storage-setup)
+       * [SDCard Health Checker - via "Agnostics"](https://github.com/shermand100/PiNodeXMR/wiki/Manual#agnostics---sd-card-health-checker)
+     * [Update Tools](https://github.com/shermand100/PiNodeXMR/wiki/Manual#update-tools)
+       * [Update Monero](https://github.com/shermand100/PiNodeXMR/wiki/Manual#update-monero)
+       * [Update PiNode-XMR](https://github.com/shermand100/PiNodeXMR/wiki/Manual#update-pinode-xmr)
+       * [Update Blockchain Explorer](https://github.com/shermand100/PiNodeXMR/wiki/Manual#update-block-explorer)
+       * [Update background system dependencies](https://github.com/shermand100/PiNodeXMR/wiki/Manual#update-background-system-dependencies)
+     * [Node Tools](https://github.com/shermand100/PiNodeXMR/wiki/Manual#node-tools)
+       * [Start/Stop Blockchain Explorer](https://github.com/shermand100/PiNodeXMR/wiki/Manual#startstop-blockchain-explorer)
+       * [Prune Node](https://github.com/shermand100/PiNodeXMR/wiki/Manual#prune-node)
+       * [Pop Blocks](https://github.com/shermand100/PiNodeXMR/wiki/Manual#pop-blocks)
+     * [Extra Network Tools](https://github.com/shermand100/PiNodeXMR/wiki/Manual#extra-network-tools)
+       * [Install tor](https://github.com/shermand100/PiNodeXMR/wiki/Manual#install-tor)
+       * [View tor NYX - (network monitor)](https://github.com/shermand100/PiNodeXMR/wiki/Manual#tor-nyx)
+       * [Install PiVPN](https://github.com/shermand100/PiNodeXMR/wiki/Manual#install-pivpn)
+       * [Install No-IP (Dynamic DNS)](https://github.com/shermand100/PiNodeXMR/wiki/Manual#noipcom-dynamic-dns)
   
-* [A note on tor](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#tor)
-* [Connecting a Wallet -LAN](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#connecting-a-wallet---lan)
-  * [Monero GUI](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#monero-gui)
-  * [Monerujo app](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#monerujo-app)
-* [Connecting a wallet - External Connections](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#connecting-a-wallet---external-connections)
-  * [IP address considerations](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#ip-address-considerations)
-  * [Port Forwarding](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#port-forwarding)
+* [A note on tor](https://github.com/shermand100/PiNodeXMR/wiki/Manual#tor)
+* [Connecting a Wallet -LAN](https://github.com/shermand100/PiNodeXMR/wiki/Manual#connecting-a-wallet---lan)
+  * [Monero GUI](https://github.com/shermand100/PiNodeXMR/wiki/Manual#monero-gui)
+  * [Monerujo app](https://github.com/shermand100/PiNodeXMR/wiki/Manual#monerujo-app)
+* [Connecting a wallet - External Connections](https://github.com/shermand100/PiNodeXMR/wiki/Manual#connecting-a-wallet---external-connections)
+  * [IP address considerations](https://github.com/shermand100/PiNodeXMR/wiki/Manual#ip-address-considerations)
+  * [Port Forwarding](https://github.com/shermand100/PiNodeXMR/wiki/Manual#port-forwarding)
   
 ## Features:
 * 7 Node modes (click to start)
@@ -119,7 +119,7 @@ Dan
 
 ## Hardware requirements:
 
-**For full hardware support view the [PiNode-XMR Hardware Wiki](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Hardware)**
+**For full hardware support view the [PiNode-XMR Hardware Wiki](https://github.com/shermand100/PiNodeXMR/wiki/Hardware)**
 
 General
 1. * Raspberry Pi 3/4 (incl B&+ models) for Pre-Configured disk image
@@ -127,7 +127,7 @@ General
 2. Ethernet connection (can be replaced by WiFi after config, hardware dependant)
 3. Some kind of storage. This project can run entirely from an inexpensive MicroSD card. However experience with this has shown that MicroSD's last about a year before they show signs of fatigue and incur errors. I am now of the opinion that where possible, if your hardware allows, you should try to use USB booting via USB3. What I mean by this is that the Raspberry Pis and Rock64 devices allow you to flash your OS boot images directly to a USB HDD/SSD/NVMe and build PiNodeXMR from there. Read/write performance is greatly improved, as is longevity. A hybrid is also possible if USB boot is not possible with the OS on a MicroSD and the blockchain on a USB device.
 
-It is strongly suggested you consult the [PiNode-XMR Hardware Wiki](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Hardware) before committing to purchases for this project. 
+It is strongly suggested you consult the [PiNode-XMR Hardware Wiki](https://github.com/shermand100/PiNodeXMR/wiki/Hardware) before committing to purchases for this project. 
 
 
 A final point on the hardware. This node is designed to be used 'headless'. The HDMI cable, mouse and keyboard is not required. This should allow you to tuck the node away somewhere and all interactions can be made with a device (pc or mobile) that is connected to the same network (your home one in most cases).
@@ -140,13 +140,13 @@ Where possible use Ubuntu Server 22.04 LTS. This is available for most devices, 
 
 **Important - this project is intended to convert your device into a dedicated Monero node from a clean OS. Running this script on top of anything else existing on the device will likely overwrite it in an unrecoverable manner**
 
-![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/OS-Select.gif)
+![PiNode-XMR landing page](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/OS-Select.gif)
 
 ### All Devices
 Install your Ubuntu disk image as usual and ideally SSH into it. Raspberry Pi users often find their username password is 'pi' and 'raspberry' by default. Other users that have sourced their device's Ubuntu OS from elsewhere (not Raspberry Pi) may find their login is User:'ubuntu' & Pass:'ubuntu'. Once logged in they can proceed with the PiNodeXMR install command below. 
 If you log in first time with User:'root' & Pass:'1234' create a user called 'ubuntu' when prompted before running the install command.  
 
-`wget -O - https://raw.githubusercontent.com/monero-ecosystem/PiNode-XMR/master/Install-PiNode-XMR.sh | bash`
+`wget -O - https://raw.githubusercontent.com/shermand100/PiNodeXMR/master/Install-PiNode-XMR.sh | bash`
 
 You will see the screenshot above to make your selection. Follow the on screen instructions.
 
@@ -158,14 +158,14 @@ Stage 2 once rebooted. Log back in with user `pinodexmr` and password `PiNodeXMR
 
 Welcome to the PiNode-XMR community!
 
-![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Install-Complete.gif)
+![PiNode-XMR landing page](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/Install-Complete.gif)
 
 
 ## Community made Videos
 
 Motherland Engineering has made this quirky and helpful video showing the setup and some troubleshooting steps for those that like this format and examples. A big thanks for his contribution!
 
-[![Motherland Engineering Video](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/motherlandEngineering.png)](https://youtu.be/riK8t_4llXw)
+[![Motherland Engineering Video](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/motherlandEngineering.png)](https://youtu.be/riK8t_4llXw)
 
 ## Downloads
 #### Download PiNode-XMR disk image for Raspberry Pi 3b+ & 4
@@ -209,7 +209,7 @@ Your Web-UI should be available on [pinodexmr.local](http://pinodexmr.local) fro
 When you enter this IP address into the web browser of a device on the same network as your Node you'll be presented with the following screen...
 
 
-![PiNode-XMR landing page](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/index.png)
+![PiNode-XMR landing page](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/index.png)
 
 From here click on "Web Terminal" from the top navigation bar. You will most probably get a warning that it isn't a secure site. I haven't yet configured SSL certificates yet so this is normal. Click proceed and login with the default Username and password of:
 
@@ -217,7 +217,7 @@ Username: pinodexmr
 
 Password: PiNodeXMR
 
-![PiNode-XMR web terminal](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/Welcome_screen.png)
+![PiNode-XMR web terminal](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/Welcome_screen.png)
 
 If this is your devices first boot then follow the select "System Settings" and the two password setting options should be used for "Master" and "RPC". 
 
@@ -235,13 +235,13 @@ I'll also take this opportunity to mention that most of the displays of Node and
 This is the main page for starting/stopping and setting variables on your node. It can either be started as a Clearnet Private/Public,tor or Mining node, and you may switch between modes as you wish. The node has memory, so if power is lost and restored the node will reboot and continue in the mode it was last set, hence the wording on the Node Status page to remind you what you last clicked.
 
 ### Clearnet Nodes
-![Clearnet Nodes](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/clearnet.png)
+![Clearnet Nodes](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/clearnet.png)
 
 These nodes will broadcast all transactions over IPv4.
 
 - *Private Node:* A node that only you can connect a wallet to using the RPC username and password you've set. How you configure your firewall will determine external access, (covered later)
 
-- *Public Node (Free External RPC):* A full public node that is free to all users anywhere in the world. You can set a custom port here if you want, but whatever port is used must be [forwarded.](https://github.com/monero-ecosystem/PiNode-XMR/wiki/Manual#port-forwarding)
+- *Public Node (Free External RPC):* A full public node that is free to all users anywhere in the world. You can set a custom port here if you want, but whatever port is used must be [forwarded.](https://github.com/shermand100/PiNodeXMR/wiki/Manual#port-forwarding)
 
 - *Public Node (Requires RPC Pay):* Be a little patient for this cool new feature, where you could be paid to run this node. See [Monero project commit message for this feature](https://github.com/monero-project/monero/commit/2899379791b7542e4eb920b5d9d58cf232806937). This feature is installed but waiting for a fix to be committed. More info on the issue [monero-project pull #6260](https://github.com/monero-project/monero/pull/6260) & context [monero-project issue #3083](https://github.com/monero-project/monero/issues/3083). Expect to be active on release of Monero 0.15.0.3. I've put the settings is according to this documentation but have been unable to test yet. Minor tweak at time of release may also be necessary.
 
@@ -250,7 +250,7 @@ Stop the current service before starting a new one.**
 
 ### Mining
 
-![Mining](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/mining.png)
+![Mining](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/mining.png)
 
 TBH this is a feature I expected people to ask for and it was simple enough to implement so it's included. The Raspberry Pi is absolutely unsuitable for this purpose, but there it is. 
 Enter your address on the right and the page will confirm submission with a read-back. Hit start (once all previous instances of the node have been stopped) and enjoy your sub 1H/s. Setting mining intensity (default 50%) can  be found in the build/developer notes at the end of this manual.
@@ -258,7 +258,7 @@ A final note on this, now I've updated to v2 of this project and RandomX has com
 
 ### Anonymity Nodes
 
-![Annonymity Nodes](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/anonymity.png)
+![Annonymity Nodes](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/anonymity.png)
 
 Run a private node that broadcasts your transactions over either Tor or I2P.
 
@@ -268,7 +268,7 @@ Run a private node that broadcasts your transactions over either Tor or I2P.
  
  ### Global Settings
 
-![Global Settings](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/global_settings.png)
+![Global Settings](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/global_settings.png)
 
 - *RPC Port:* Here you can set the *unrestricted* RPC port.
 
@@ -282,19 +282,19 @@ Run a private node that broadcasts your transactions over either Tor or I2P.
 
 ## Node Status -
 
-![Node Status](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/nodestatus.png)
+![Node Status](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/nodestatus.png)
 
 This is the go-to page for the overall health of the node showing summaries for the Monero software and you'll also find hardware info such as RAM usage, CPU temperature and storage usage. At the bottom of this page you'll also find a toggle button to enable/disable the 2GB swap file. This 2GB swap file is designed for use when asking the node to perform intensive tasks such as the initial sync, pruning or if you were to ever import a new blockchain from an external device. Under normal operation of the node once sync'd it is advised to disable the swapfile to preserve the read/write health of your storage device.
 
 ## Monero Blockchain Explorer
 
-![Block Explorer Status](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/blockexplorer.png)
+![Block Explorer Status](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/blockexplorer.png)
 
 **New** With some collaboration from its maker reddit user /u/mWo12 I've managed to include his "Onion Monero-Blockchain Explorer" which is a fantastic tool for any auditing needs you have and don't want to send view_keys to any external website/untrusted source. It also includes a transaction pusher for those cold wallet users. The Explorer is all open source and can be found here [Github - Onion Monero Blockchain Explorer](https://github.com/moneroexamples/onion-monero-blockchain-explorer). Many thanks to /u/mWo12.
 
 ## Transaction Status
 
-![Transaction Status](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/transactions.png)
+![Transaction Status](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/transactions.png)
 
 A very useful page. Here you can check to see if a transaction you have broadcast has done so successfully. Most web browsers have a search function (CTRL+F) use this to search the page by Transaction ID and if broadcast it will find it in the lower box.
 
@@ -302,7 +302,7 @@ The Overview above gives a picture of the general network condition and estimate
 
 ## Connection Status
 
-![Connection Status](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/connectionstatus.png)
+![Connection Status](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/connectionstatus.png)
 
 Displays OUT and IN peers along with their 'state' which is commonly either 'normal' or 'synchronising' it also gives some detail to data consumption.
 
@@ -312,7 +312,7 @@ That list of nodes is viewable in full at the bottom of the page.
 
 ## Log:
 
-![Log](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/logs.png)
+![Log](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/logs.png)
 
 A selection of logs are available here. Debug.log is the system log for any PiNodeXMR installs/updates. If PiNodeXMR fails to behave as expected this may help. Each of the other features logs should be viewable via the log-io button for live streaming. If after starting a feature you don't see the log stream, use the log-io restart button, sometimes it needs a nudge. I strongly suggest that if you find Monero [WARN] flags in the logs you consult google first. Monero is plenty developed by now that most questions have been answered by other users, and most warnings (once investigated of course) can be safely ignored and are connection related as peers drop off the network.
 
@@ -320,7 +320,7 @@ A selection of logs are available here. Debug.log is the system log for any PiNo
 
 ## System Settings
 
-![System-Settings](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/system-settings.png)
+![System-Settings](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/system-settings.png)
 
 ### Armbian-config - Hardware management
  Here are the standard hardware config options that the OS provides. A detailed explanation of each feature is best found at the official Raspbery Pi pages: https://www.raspberrypi.org/documentation/configuration/
@@ -371,7 +371,7 @@ Before starting this test ensure you have stopped the node and block explorer, i
 
 ## Update Tools
 
-![Update-Tools](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/update-tools.png)
+![Update-Tools](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/update-tools.png)
 
 ### Update Monero
 PiNode-XMR will download a new version number from this site and compare it to your current version. If the new version number is higher you will have the option to update.
@@ -391,7 +391,7 @@ This option runs the command `sudo apt-get update && sudo apt-get upgrade -y` to
 
 ## Node Tools
 
-![Node-Tools](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/node-tools.png)
+![Node-Tools](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/node-tools.png)
 
 ### Start/Stop Blockchain Explorer
 As the title says, use this to manually start/stop the explorer.
@@ -415,7 +415,7 @@ This can be used is you have blockchain transaction errors preventing you from c
 
 ## Extra Network Tools
 
-![Network-Tools](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/network-tools.png)
+![Network-Tools](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/network-tools.png)
 
 ## Install tor
 From v3 of PiNode-XMR tor is no longer installed by default due the potential for a user to encounter trouble from censorship, political or legal issues in their country. Therefore use this option to add the tool and enable the tor mode on the web UI. Once installed see https://github.com/shermand100/pinode-xmr#tor below for how it works, and how it affects your privacy.
@@ -429,7 +429,7 @@ Detailed bandwidth stats are available when running as a tor node using the nyx 
 
 Selecting tor NYX will bring you to the terminal and be prompted for the controller password, use: `PiNodeXMR`
 
-![tor-ARM screenshot](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/arm.png)
+![tor-ARM screenshot](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/arm.png)
 
 Exit the utility by using `CTRL+C` and return to the setting menu.
 
@@ -463,7 +463,7 @@ and https://github.com/monero-project/monero/blob/master/ANONYMITY_NETWORKS.md#b
 ### Monero GUI
 To use your Monero GUI on a device that is on the same local network as your node enter the IP address you have been using to view the interface into the remote node page of the GUI, port 18081 and the RPC username/password you set in the ./setup.sh menu. You may also select ' mark as trusted daemon ' as it's your trusted node.
 
-![GUI-screenshot](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/GUIremote.png)
+![GUI-screenshot](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/GUIremote.png)
 
 Your wallet will then scan the node's blockchain for any transaction outputs that belong to your wallet, this can take a few minutes the first time but subsequent connections will only scan for changes since the last connection being much faster.
 
