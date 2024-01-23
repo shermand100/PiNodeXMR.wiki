@@ -5,12 +5,12 @@ If you encounter bugs or issues please include logs and report to:
 
 https://github.com/AthanorLabs/atomic-swap/issues
 
-* [Install](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#to-install)
-* [Make an offer of XMR](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#how-to-interact-with-the-atomic-swap-utility-to-make-offers)
-* [Take XMR offer with ETH](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#how-to-interact-with-the-atomic-swap-utility-to-take-offers)
-* [Troubleshooting](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-past-swaps)
-* [Wallet backups](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#wallet-backups)
-* [Other Payment Options](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#other-payment-options)
+* [Install](https://github.com/shermand100/PiNodeXMR/wiki/_new#to-install)
+* [Make an offer of XMR](https://github.com/shermand100/PiNodeXMR/wiki/_new#how-to-interact-with-the-atomic-swap-utility-to-make-offers)
+* [Take XMR offer with ETH](https://github.com/shermand100/PiNodeXMR/wiki/_new#how-to-interact-with-the-atomic-swap-utility-to-take-offers)
+* [Troubleshooting](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-past-swaps)
+* [Wallet backups](https://github.com/shermand100/PiNodeXMR/wiki/_new#wallet-backups)
+* [Other Payment Options](https://github.com/shermand100/PiNodeXMR/wiki/_new#other-payment-options)
 
 ### To install:
 
@@ -25,17 +25,17 @@ For PiNodeXMR versions below v5.23.08 an update to this version is required.
 We're excited for a full Web based interface in the future, it's in the works.
 For now we can get most of the basic functions from a menu I've added to the terminal setup menu:
 
-![Atomic Swap Menu](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/atomicSwapMenu.png)
+![Atomic Swap Menu](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/atomicSwapMenu.png)
 
-* [View Balances](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-balances)
-* [View Monero Address + QR](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-monero-address--qr)
-* [View Ethereum Address + QR](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-ethereum-address--qr)
-* [View Past Swaps](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-past-swaps)
-* [View Status of Ongoing Swaps](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#view-status-of-ongoing-swaps)
-* [Clear All Offers](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#clear-all-offers)
-* [Discover Available XMR->ETH Offers](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#discover-available-xmr-eth-offers)
-* [Suggested XMR ETH Exchange Rate](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#suggested-xmr-eth-exchange-rate)
-* [Create XMR Sell Offer](https://github.com/monero-ecosystem/PiNode-XMR/wiki/_new#create-xmr-sell-offer)
+* [View Balances](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-balances)
+* [View Monero Address + QR](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-monero-address--qr)
+* [View Ethereum Address + QR](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-ethereum-address--qr)
+* [View Past Swaps](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-past-swaps)
+* [View Status of Ongoing Swaps](https://github.com/shermand100/PiNodeXMR/wiki/_new#view-status-of-ongoing-swaps)
+* [Clear All Offers](https://github.com/shermand100/PiNodeXMR/wiki/_new#clear-all-offers)
+* [Discover Available XMR->ETH Offers](https://github.com/shermand100/PiNodeXMR/wiki/_new#discover-available-xmr-eth-offers)
+* [Suggested XMR ETH Exchange Rate](https://github.com/shermand100/PiNodeXMR/wiki/_new#suggested-xmr-eth-exchange-rate)
+* [Create XMR Sell Offer](https://github.com/shermand100/PiNodeXMR/wiki/_new#create-xmr-sell-offer)
 
 ### View Balances
 Generated from `~/atomic-swap/bin/swapcli balances`
@@ -60,7 +60,7 @@ This and the below option show their respective Addresses and QR codes. These ca
 
 Example:
 
-![Atomic Swap Menu](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/atomicSwapMoneroBal.png)
+![Atomic Swap Menu](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/atomicSwapMoneroBal.png)
 
 _Note: A sufficient size screen resolution is needed to display the QR code properly._
 
@@ -134,7 +134,7 @@ Where offering 1 XMR receives 0.085888 ETH in return.
 
 Ok the business end. Shown here is a Gif of the Steps to offer a XMR->ETH swap:
 
-![Atomic Swap Example](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/atomicSwapExample.gif)
+![Atomic Swap Example](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/atomicSwapExample.gif)
 
 1) With you Monero Wallet suitably funded, select the MINIMUM amount of XMR you'll sell in one swap. MUST BE MIN 0.01 ETH EQUIVILANT
 2) Select the MAXIMUM amount of XMR you'll sell in one swap. MUST BE MIN 0.01 ETH EQUIVILANT AND LARGER THAN YOUR SET MINIMUM
