@@ -6,6 +6,9 @@ Examples:
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
 
+## 6.24.01
+* Major version flag used to signal move from GitHub repository /monero-ecosystem/ to my personal GitHub /shermand100/ due to /monero-ecosystem/ wind-down and closure. All devices after migration will show v6 on Web-UI index to confirm successful move.
+
 ## 5.24.01
 * Add integrated P2Pool status page for local mining pool stats.
 
