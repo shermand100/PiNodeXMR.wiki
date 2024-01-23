@@ -8,7 +8,7 @@ This has been made possible by implementing [VTNerd's project "Monero-LWS"](http
 
 Whilst further testing takes place this feature can be accessed from the terminal settings menu. It will migrate to the Web-UI soon as a major feature.
 
-![node-tools](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/node-tools.png)
+![node-tools](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/node-tools.png)
 
 On selecting to install, PiNodeXMR will download and configure the service.
 
@@ -32,11 +32,11 @@ To add a wallet to monitor select "Monero-LWS Admin" from the terminal menu.
 
 These steps support copy/paste, please check the info is correct.
 
-![walletAdd](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/lwsWalletAdd.png)
+![walletAdd](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/lwsWalletAdd.png)
 
 Then you will be prompted for the VIEW KEY for this address. Ensure you DO NOT mistakenly add your PRIVATE KEY. Your PRIVATE KEY should NEVER be shared with anyone.
 
-![viewKey](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/lwsViewKey.png)
+![viewKey](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/lwsViewKey.png)
 
 And that's it! Monero-LWS will then search your local blockchain for any transaction outputs that belong to your wallet. Initially this will take several hours, but once checked Monero-LWS will continue to monitor new blocks for funds you own.
 
@@ -44,7 +44,7 @@ And that's it! Monero-LWS will then search your local blockchain for any transac
 
 The desktop and mobile MyMonero wallet supports the lightweight wallet feature. In the preferences section of the program/app you can specify a custom server. Here we will enter the address of your node with the port 8443:
 
-<img src="https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/androidMyMonero.png" width="40%" height="40%">
+<img src="https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/androidMyMonero.png" width="40%" height="40%">
 
 In this example the local IP is used. With port forwarding on your router this can be reached externally too, or pair this with the DynamicDNS tool found in the PiNodeXMR menu.
 
@@ -60,7 +60,7 @@ The keys are held on the PiNodeXMR at /home/pinodexmr/lwsSslCert/
 
 For simplicity I recommend using WinSCP to view and transfer these files (it's free).
 
-![winScpCert](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/WinSCPcerts.png)
+![winScpCert](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/WinSCPcerts.png)
 
 ### For Windows MyMonero
 
@@ -68,13 +68,13 @@ Copy the "cert.pem" file from PiNodeXMR as shown above to your PC.
 
 Then use your system search bar (bottom left) for "certificate" and select "Manage Computer Certificates"
 
-![Win search cert](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/winAddCert2.png)
+![Win search cert](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/winAddCert2.png)
 
 Finally, select "Trusted Root Certification", and right click "Certificates", "All Tasks", "Import".
 
 Follow through the wizard and "browse" for the cert.pem file you copied from PiNodeXMR. Under "filetype" you will need to select "all files".
 
-![](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/winAddCert1.png)
+![](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/winAddCert1.png)
 
 With the certificate installed (and restart Windows) your MyMonero wallet can connect securely to your node, sync free!
 
