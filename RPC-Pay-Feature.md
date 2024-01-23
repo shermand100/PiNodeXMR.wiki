@@ -10,7 +10,7 @@ Enter a valid Monero Address for payment of a successfully mined block by a clie
 
 _Values can be copy/pasted into the text boxes. Click outside of the box to save the new value. This will be confirmed by receiving a web notification._
 
-![RPC Pay](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/rpc_pay_webui.png)
+![RPC Pay](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/rpc_pay_webui.png)
 
 Quoting https://www.monerooutreach.org/stories/RPC-Pay.html
 > The payment address is a standard Monero payment address that will receive payments whenever a mining hash payment actually mines a new block. The rpc-payment-credits and payment-difficulty values work together so that a client receives the ratio credits/difficulty for each mining hash provided. These examples (Credits: 250, Difficulty: 1000), which you will want to change to suit your needs, would give 250/1000 = 0.25 credits per hash.
@@ -38,7 +38,7 @@ If you need help creating a new wallet there are plenty of good sources that tal
 
 Once your wallet is open you will see the following:
 
-![RPC Wallet 1 - test](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/rpc_pay_wallet.png)
+![RPC Wallet 1 - test](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/rpc_pay_wallet.png)
 
 There are three useful commands relevant to the RPC Pay system:
 * `start_mining_for_rpc`
@@ -59,7 +59,7 @@ Your wallet with continue with it's credit balance from it's previous session.
 
 _Note: This also allows you to mine for RPC credits with a powerful device, then login with a weak device (using this key) so the weak device can use the credits._
 
-![returning client](https://github.com/monero-ecosystem/PiNode-XMR/blob/master/Screenshots/rpc_pay_wallet2.png)
+![returning client](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/rpc_pay_wallet2.png)
 
 
 ***
