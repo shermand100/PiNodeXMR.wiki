@@ -1,5 +1,14 @@
 ## System Related:
 
+* #### For PiNodeXMR v5 and lower (shown on the Web-UI index page)
+In Jan 2024 our GitHub home (/monero-ecosystem/) closed down and we moved to a new home here under my personal GitHub repository. Due to this many links in scripts require updating. Luckily it's super simple, the update script here in our new home will bring you to PiNodeXMR v6.
+
+At the command line simply run: `wget -O - update.pinodexmr.co.uk | bash` to come over to the new home.
+
+_For those that don't like redirect links the direct is_ - `wget -O - https://raw.githubusercontent.com/shermand100/PiNodeXMR/master/update-pinodexmr.sh | bash`
+
+On completion you should see V6 displayed on the Web-UI index page.
+
 * #### Debug Log
 During install a debug file is generated at the path /home/pinodexmr/debug.log  Any errors from a failed install are passed to this file and may be helpful should you have a problem. Most commonly errors on first build are due to a dependency not being downloaded (server 404), the install command can be run multiple times. This file can be downloaded for viewing in the 'logs' tab of the Web-UI.
 
