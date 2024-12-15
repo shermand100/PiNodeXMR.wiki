@@ -10,7 +10,7 @@ Should you be curious to the nature of your "exposure" you may be interested to 
 ***
 
 
-To then mitigate this risk, as of December 2012, and PiNodeXMR v6.24.12 Additional tools and options are available in the terminal setup Menu.
+To then mitigate this risk, as of December 2024, and PiNodeXMR v6.24.12 Additional tools and options are available in the terminal setup Menu.
 
 ![Ban List Menu](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/Ban%20List%20Menu.png)
 
