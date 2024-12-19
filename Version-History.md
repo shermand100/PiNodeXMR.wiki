@@ -6,6 +6,11 @@ Examples:
 
 Format was changed to allow better sequential updates in scripts (32004 numerically succeeds 32003 better in new format)
 
+## 6.24.12
+* Main update - MRL recommends use of Ban lists to remove suspected malicious peers from monerod connections. With concerns acknowledged that this list has some degree of censorship/centralization, ban lists are optional. Find ban list options in the terminal settings menu under "Extra Network Tools", Ban lists from known monero community users can be incorporated from here, or additionally a custom ban list of your own specification can be added.
+* Major - (June 24) Atomic Swaps ETH->XMR courtesy of AthanorLabs. Make and take offers available, currently low liquidity.
+* Minor - more robust tor update method ( trying to reduce instances of expired keys for tor update ), with detection for system architecture.
+
 ## 6.24.01
 * Major version flag used to signal move from GitHub repository /monero-ecosystem/ to my personal GitHub /shermand100/ due to /monero-ecosystem/ wind-down and closure. All devices after migration will show v6 on Web-UI index to confirm successful move.
 
