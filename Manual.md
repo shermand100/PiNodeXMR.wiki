@@ -1,8 +1,8 @@
 ![PiNode-XMR logo](https://github.com/shermand100/PiNodeXMR/blob/master/Screenshots/PiNode-XMR%20logo.jpg)
-# User Manual v6.24.01-Open-Build		
+# User Manual v6.24.12-Open-Build		
 #### Self Install Open Source Build for PiNodeXMR based on Ubuntu Server 22.04 LTS (All devices)
 or
-#### Pre assembled disk images available for download (Raspberry Pi 3b+ & 4)
+#### Pre assembled disk images available for download (Raspberry Pi 3b+ & 4, RockPro64, OdroidXU4, RockPi4)
 
 ## Support
 
@@ -145,6 +145,10 @@ Where possible use Ubuntu Server 22.04 LTS. This is available for most devices, 
 ### All Devices
 Install your Ubuntu disk image as usual and ideally SSH into it. Raspberry Pi users often find their username password is 'pi' and 'raspberry' by default. Other users that have sourced their device's Ubuntu OS from elsewhere (not Raspberry Pi) may find their login is User:'ubuntu' & Pass:'ubuntu'. Once logged in they can proceed with the PiNodeXMR install command below. 
 If you log in first time with User:'root' & Pass:'1234' create a user called 'ubuntu' when prompted before running the install command.  
+
+`wget -O - install.pinodexmr.co.uk | bash`
+
+The above is easiest to type. It redirects to the full path below which if you wish can be copy/pasted instead.
 
 `wget -O - https://raw.githubusercontent.com/shermand100/PiNodeXMR/master/Install-PiNode-XMR.sh | bash`
 
