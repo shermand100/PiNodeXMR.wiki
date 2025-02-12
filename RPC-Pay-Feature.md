@@ -4,7 +4,15 @@ _Note:_ Additionally a Monero-cli wallet is required to use this feature.
 
 Information on the function of this feature can be found at the Monero Outreach - https://www.monerooutreach.org/stories/RPC-Pay.html
 
-The following menu can be found under the "Node Control" Tab.
+~~The following menu can be found under the "Node Control" Tab.~~ **This feature removed at PiNodeXMR version 6.25.01** due to little use and what seems to be the eventual removal from Monero codebase and ecosystem.
+However, I don't like being a spoilsport so the following can be configured in the "Custom Node" box to manually retain this feature in your PiNodeXMR. It was always going to be for advanced users anyway, these are the options flags/setting removed:
+
+`./monerod --rpc-bind-ip=$DEVICE_IP --rpc-bind-port=$MONERO_PORT --zmq-pub tcp://$DEVICE_IP:18083 --rpc-restricted-bind-port=$MONERO_RPCPAY_PORT --confirm-external-bind --rpc-payment-allow-free-loopback --ban-list /home/pinodexmr/ban_list_InUse.txt --rpc-ssl disabled --in-peers=$IN_PEERS --out-peers=$OUT_PEERS --limit-rate-up=$LIMIT_RATE_UP --limit-rate-down=$LIMIT_RATE_DOWN --max-log-file-size=10485760 --log-level=1 --max-log-files=1 --pidfile /home/pinodexmr/monero/build/release/bin/monerod.pid --rpc-payment-address=$PAYMENT_ADDRESS --rpc-payment-credits=$CREDITS --rpc-payment-difficulty=$DIFFICULTY --public-node --enable-dns-blocklist --detach`
+
+
+For context, below is the original implementation and wallet CLI use...
+***
+
 
 Enter a valid Monero Address for payment of a successfully mined block by a client wallet, credits and difficulty value.
 
