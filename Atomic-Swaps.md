@@ -1,3 +1,4 @@
+# Sept 2026 - Project Obsolete and Archived by Developers. Removed from PiNodeXMR Nov'26
 # This Wiki shows a simplified example of how to use [AthanorLabs Atomic Swap Utility](https://github.com/AthanorLabs/atomic-swap) in conjunction with PiNodeXMR
 
 This Utility is created and maintained by AthanorLabs. We like it so have brought it to your attention via PiNodeXMR but be mindful of local regulations regarding crypto swaps and any tax implications you may incur through it's use. PiNodeXMR does not endorse it's use and is very aware this is in BETA so funds may be at risk from undiscovered bugs. However it is from testing by individuals like you than confidence in it is gained.
